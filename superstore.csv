@@ -1,0 +1,1001 @@
+Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Region,Product ID,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+ORD-2023-0001,2023-01-03,2023-01-07,Standard Class,CUST-130,Carla Evans,Consumer,United States,Cincinnati,Ohio,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),71.82,9,0.16,16.02
+ORD-2023-0002,2023-01-05,2023-01-05,Same Day,CUST-008,Rosa Zimmerman,Consumer,United States,Seattle,Washington,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),75.05,10,0.21,13.05
+ORD-2023-0003,2023-01-05,2023-01-05,Same Day,CUST-059,Emma Lopez,Corporate,United States,Montgomery,Alabama,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,241.92,6,0.04,91.92
+ORD-2023-0004,2023-01-05,2023-01-09,Standard Class,CUST-152,Maya Watson,Home Office,United States,Houston,Texas,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,35.64,2,0.01,13.64
+ORD-2023-0005,2023-01-08,2023-01-12,Standard Class,CUST-075,William King,Consumer,United States,Rochester,New York,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),128.16,12,0.11,44.16
+ORD-2023-0006,2023-01-08,2023-01-10,First Class,CUST-087,Noah Bennett,Home Office,United States,San Antonio,Texas,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),39.42,5,0.17,8.42
+ORD-2023-0007,2023-01-08,2023-01-10,First Class,CUST-087,Noah Bennett,Home Office,United States,San Antonio,Texas,Central,TEC-06,Technology,Machines,Epson WorkForce Printer,1148.0,5,0.18,23.0
+ORD-2023-0008,2023-01-08,2023-01-13,Standard Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,291.4,1,0.06,66.4
+ORD-2023-0009,2023-01-08,2023-01-14,Standard Class,CUST-149,Rosa Young,Home Office,United States,Trenton,New Jersey,East,TEC-07,Technology,Machines,Samsung 27-inch Monitor,620.0,2,0.0,150.0
+ORD-2023-0010,2023-01-09,2023-01-11,Second Class,CUST-057,Samuel Adams,Corporate,United States,Los Angeles,California,West,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,499.2,2,0.22,-76.8
+ORD-2023-0011,2023-01-09,2023-01-15,Standard Class,CUST-125,Tanya Foster,Corporate,United States,Savannah,Georgia,South,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,399.36,13,0.04,126.36
+ORD-2023-0012,2023-01-11,2023-01-17,Standard Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),190.0,5,0.0,55.0
+ORD-2023-0013,2023-01-12,2023-01-14,First Class,CUST-120,Isabel Green,Corporate,United States,Tampa,Florida,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,102.6,6,0.05,36.6
+ORD-2023-0014,2023-01-13,2023-01-15,First Class,CUST-101,Jacob Carter,Home Office,United States,Milwaukee,Wisconsin,Central,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,1641.6,9,0.43,-950.4
+ORD-2023-0015,2023-01-16,2023-01-23,Standard Class,CUST-007,Maya Nelson,Consumer,United States,Springfield,Illinois,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),413.82,11,0.01,116.82
+ORD-2023-0016,2023-01-18,2023-01-19,First Class,CUST-119,Zara Carter,Consumer,United States,Birmingham,Alabama,South,FUR-03,Furniture,Chairs,Novimex Swivel Chair,1008.0,5,0.04,258.0
+ORD-2023-0017,2023-01-18,2023-01-25,Standard Class,CUST-134,Farhan Usman,Consumer,United States,San Antonio,Texas,Central,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,163.35,1,0.01,45.35
+ORD-2023-0018,2023-01-22,2023-01-26,Standard Class,CUST-154,Farhan King,Consumer,United States,Baltimore,Maryland,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,204.0,3,0.0,78.0
+ORD-2023-0019,2023-01-24,2023-01-28,Second Class,CUST-116,Carla Zimmerman,Consumer,United States,Cleveland,Ohio,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,137.7,9,0.15,38.7
+ORD-2023-0020,2023-01-25,2023-01-30,Standard Class,CUST-159,Tanya Bennett,Corporate,United States,Richmond,Virginia,South,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,327.6,5,0.16,67.6
+ORD-2023-0021,2023-01-26,2023-01-27,First Class,CUST-030,Priya Jones,Home Office,United States,San Francisco,California,West,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,215.28,4,0.31,7.28
+ORD-2023-0022,2023-01-27,2023-01-29,First Class,CUST-096,Daniel Harris,Consumer,United States,Philadelphia,Pennsylvania,East,FUR-01,Furniture,Tables,Hon Conference Table,1965.6,3,0.16,135.6
+ORD-2023-0023,2023-01-28,2023-01-29,First Class,CUST-018,Rosa Owens,Consumer,United States,San Jose,California,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,184.14,9,0.07,49.14
+ORD-2023-0024,2023-02-01,2023-02-03,First Class,CUST-050,Victoria Parker,Consumer,United States,Houston,Texas,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,124.08,6,0.06,34.08
+ORD-2023-0025,2023-02-03,2023-02-03,Same Day,CUST-157,Zara Jones,Consumer,United States,Baltimore,Maryland,East,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),234.0,10,0.1,6.0
+ORD-2023-0026,2023-02-07,2023-02-11,Standard Class,CUST-153,Brian Young,Consumer,United States,Dallas,Texas,Central,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),174.2,10,0.33,-53.8
+ORD-2023-0027,2023-02-08,2023-02-10,Second Class,CUST-061,Isabel Rivera,Corporate,United States,Tucson,Arizona,West,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,6486.0,6,0.06,1746.0
+ORD-2023-0028,2023-02-11,2023-02-15,Standard Class,CUST-114,Brian Nelson,Consumer,United States,Seattle,Washington,West,FUR-01,Furniture,Tables,Hon Conference Table,780.0,1,0.0,170.0
+ORD-2023-0029,2023-02-14,2023-02-18,Second Class,CUST-001,William Campbell,Consumer,United States,Trenton,New Jersey,East,TEC-05,Technology,Copiers,Canon imageCLASS Copier,3069.0,5,0.01,719.0
+ORD-2023-0030,2023-02-14,2023-02-16,Second Class,CUST-136,Alice Rivera,Consumer,United States,Jacksonville,Florida,South,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,122.1,1,0.26,4.1
+ORD-2023-0031,2023-02-14,2023-02-18,Second Class,CUST-149,Rosa Young,Home Office,United States,Trenton,New Jersey,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,306.0,5,0.1,96.0
+ORD-2023-0032,2023-02-15,2023-02-21,Standard Class,CUST-099,Samuel Rivera,Home Office,United States,Ann Arbor,Michigan,Central,TEC-07,Technology,Machines,Samsung 27-inch Monitor,269.7,1,0.13,34.7
+ORD-2023-0033,2023-02-15,2023-02-16,First Class,CUST-113,Liam Nelson,Consumer,United States,Worcester,Massachusetts,East,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),189.28,8,0.09,6.88
+ORD-2023-0034,2023-02-16,2023-02-23,Standard Class,CUST-064,Daniel Zimmerman,Consumer,United States,Denver,Colorado,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),100.32,12,0.12,25.92
+ORD-2023-0035,2023-02-18,2023-02-24,Standard Class,CUST-045,Farhan Scott,Home Office,United States,Tacoma,Washington,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,422.4,2,0.12,86.4
+ORD-2023-0036,2023-02-18,2023-02-19,First Class,CUST-154,Farhan King,Consumer,United States,Baltimore,Maryland,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),47.4,5,0.21,12.4
+ORD-2023-0037,2023-02-21,2023-02-25,Second Class,CUST-092,Quinn Carter,Corporate,United States,Eugene,Oregon,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,127.84,2,0.06,43.84
+ORD-2023-0038,2023-02-22,2023-02-24,Second Class,CUST-026,Tanya Price,Consumer,United States,Newark,New Jersey,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),100.8,8,0.16,24.8
+ORD-2023-0039,2023-02-23,2023-03-02,Standard Class,CUST-056,Kavya Price,Consumer,United States,Boulder,Colorado,West,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,767.25,5,0.07,177.25
+ORD-2023-0040,2023-02-24,2023-03-01,Standard Class,CUST-121,Umar Adams,Corporate,United States,Salem,Oregon,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,99.54,7,0.21,22.54
+ORD-2023-0041,2023-02-24,2023-03-02,Standard Class,CUST-148,Maya Owens,Home Office,United States,Jacksonville,Florida,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,178.2,11,0.1,57.2
+ORD-2023-0042,2023-02-24,2023-02-25,First Class,CUST-158,Farhan Owens,Consumer,United States,Dallas,Texas,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1209.0,5,0.22,84.0
+ORD-2023-0043,2023-02-27,2023-03-01,First Class,CUST-024,Quinn Vargas,Consumer,United States,Tucson,Arizona,West,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),380.0,10,0.0,110.0
+ORD-2023-0044,2023-02-27,2023-03-01,Second Class,CUST-123,Olivia Carter,Consumer,United States,Phoenix,Arizona,West,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,260.0,1,0.0,65.0
+ORD-2023-0045,2023-02-28,2023-03-02,First Class,CUST-135,Carla Jones,Consumer,United States,Kansas City,Missouri,Central,TEC-05,Technology,Copiers,Canon imageCLASS Copier,2294.0,5,0.26,-56.0
+ORD-2023-0046,2023-03-02,2023-03-07,Standard Class,CUST-139,Umar Jones,Consumer,United States,Spokane,Washington,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,240.0,1,0.0,72.0
+ORD-2023-0047,2023-03-03,2023-03-05,Second Class,CUST-024,Quinn Vargas,Consumer,United States,Tucson,Arizona,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,90.0,5,0.0,35.0
+ORD-2023-0048,2023-03-03,2023-03-08,Standard Class,CUST-091,Umar Watson,Consumer,United States,Tacoma,Washington,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,211.2,1,0.12,43.2
+ORD-2023-0049,2023-03-06,2023-03-11,Standard Class,CUST-029,Samuel Usman,Consumer,United States,Knoxville,Tennessee,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1333.0,5,0.14,158.0
+ORD-2023-0050,2023-03-06,2023-03-12,Standard Class,CUST-065,Isabel Young,Home Office,United States,Chicago,Illinois,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),66.24,8,0.31,10.24
+ORD-2023-0051,2023-03-08,2023-03-13,Standard Class,CUST-009,Priya Reed,Home Office,United States,Jacksonville,Florida,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,81.9,7,0.35,4.9
+ORD-2023-0052,2023-03-09,2023-03-11,First Class,CUST-051,William Diaz,Corporate,United States,Tampa,Florida,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,100.8,7,0.2,23.8
+ORD-2023-0053,2023-03-13,2023-03-17,Second Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,TEC-06,Technology,Machines,Epson WorkForce Printer,504.0,2,0.1,54.0
+ORD-2023-0054,2023-03-14,2023-03-20,Standard Class,CUST-140,Tanya Usman,Corporate,United States,Chicago,Illinois,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,242.88,12,0.08,62.88
+ORD-2023-0055,2023-03-15,2023-03-17,First Class,CUST-136,Alice Rivera,Consumer,United States,Jacksonville,Florida,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),85.32,9,0.21,22.32
+ORD-2023-0056,2023-03-16,2023-03-23,Standard Class,CUST-088,Olivia Price,Corporate,United States,Houston,Texas,Central,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,481.8,4,0.27,9.8
+ORD-2023-0057,2023-03-17,2023-03-21,Second Class,CUST-025,Umar Nelson,Consumer,United States,San Francisco,California,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,224.0,7,0.0,77.0
+ORD-2023-0058,2023-03-17,2023-03-22,Standard Class,CUST-160,Henry Baker,Home Office,United States,Cincinnati,Ohio,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,134.16,2,0.14,30.16
+ORD-2023-0059,2023-03-18,2023-03-22,Second Class,CUST-042,Kavya Young,Corporate,United States,Rochester,New York,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,119.88,9,0.26,20.88
+ORD-2023-0060,2023-03-19,2023-03-22,Second Class,CUST-086,Kavya Vargas,Consumer,United States,San Antonio,Texas,Central,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,269.28,4,0.01,101.28
+ORD-2023-0061,2023-03-20,2023-03-22,First Class,CUST-037,Emma Jones,Consumer,United States,Durham,North Carolina,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,234.6,5,0.31,24.6
+ORD-2023-0062,2023-03-21,2023-03-24,Second Class,CUST-126,Zara Bennett,Consumer,United States,Savannah,Georgia,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,95.76,3,0.24,20.76
+ORD-2023-0063,2023-03-21,2023-03-21,Same Day,CUST-133,Farhan Campbell,Corporate,United States,Reno,Nevada,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),38.0,4,0.0,13.2
+ORD-2023-0064,2023-03-22,2023-03-26,Second Class,CUST-077,Noah Lopez,Consumer,United States,Spokane,Washington,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,163.68,8,0.07,43.68
+ORD-2023-0065,2023-03-22,2023-03-25,Second Class,CUST-119,Zara Carter,Consumer,United States,Birmingham,Alabama,South,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,827.7,3,0.11,152.7
+ORD-2023-0066,2023-03-22,2023-03-25,Second Class,CUST-157,Zara Jones,Consumer,United States,Baltimore,Maryland,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,37.84,2,0.14,7.84
+ORD-2023-0067,2023-03-23,2023-03-28,Standard Class,CUST-143,Rosa Baker,Consumer,United States,Spokane,Washington,West,TEC-06,Technology,Machines,Epson WorkForce Printer,1041.6,4,0.07,141.6
+ORD-2023-0068,2023-03-24,2023-03-28,Standard Class,CUST-041,Daniel King,Consumer,United States,New York,New York,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,228.48,4,0.16,60.48
+ORD-2023-0069,2023-03-24,2023-03-25,First Class,CUST-130,Carla Evans,Consumer,United States,Cincinnati,Ohio,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,294.0,2,0.3,-6.0
+ORD-2023-0070,2023-03-26,2023-03-27,First Class,CUST-027,Farhan Carter,Home Office,United States,Durham,North Carolina,South,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,163.84,8,0.36,-4.16
+ORD-2023-0071,2023-03-28,2023-04-04,Standard Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,FUR-08,Furniture,Tables,Bevis Conference Table,1868.8,4,0.27,-331.2
+ORD-2023-0072,2023-03-28,2023-03-30,First Class,CUST-098,Rosa Parker,Consumer,United States,Durham,North Carolina,South,TEC-05,Technology,Copiers,Canon imageCLASS Copier,2914.0,5,0.06,564.0
+ORD-2023-0073,2023-03-29,2023-04-05,Standard Class,CUST-050,Victoria Parker,Consumer,United States,Houston,Texas,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,28.08,2,0.22,6.08
+ORD-2023-0074,2023-03-30,2023-04-03,Standard Class,CUST-039,Umar Owens,Corporate,United States,Memphis,Tennessee,South,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,520.8,2,0.16,70.8
+ORD-2023-0075,2023-03-30,2023-04-05,Standard Class,CUST-082,William Usman,Corporate,United States,Colorado Springs,Colorado,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),90.24,8,0.06,34.24
+ORD-2023-0076,2023-03-31,2023-03-31,Same Day,CUST-064,Daniel Zimmerman,Consumer,United States,Denver,Colorado,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),95.0,10,0.0,33.0
+ORD-2023-0077,2023-04-01,2023-04-05,Standard Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,143.52,2,0.08,39.52
+ORD-2023-0078,2023-04-02,2023-04-08,Standard Class,CUST-005,Rosa Harris,Consumer,United States,Cambridge,Massachusetts,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,201.6,1,0.04,51.6
+ORD-2023-0079,2023-04-02,2023-04-05,Second Class,CUST-110,Olivia Sullivan,Consumer,United States,Philadelphia,Pennsylvania,East,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,1046.5,1,0.09,256.5
+ORD-2023-0080,2023-04-02,2023-04-08,Standard Class,CUST-142,Carla Bennett,Corporate,United States,Tucson,Arizona,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,41.58,1,0.01,16.58
+ORD-2023-0081,2023-04-03,2023-04-04,First Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),19.44,2,0.19,5.44
+ORD-2023-0082,2023-04-05,2023-04-10,Standard Class,CUST-020,Noah Baker,Consumer,United States,St. Louis,Missouri,Central,FUR-03,Furniture,Chairs,Novimex Swivel Chair,203.7,1,0.03,53.7
+ORD-2023-0083,2023-04-06,2023-04-07,First Class,CUST-148,Maya Owens,Home Office,United States,Jacksonville,Florida,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,157.92,4,0.06,57.92
+ORD-2023-0084,2023-04-07,2023-04-07,Same Day,CUST-081,Brian King,Consumer,United States,Grand Rapids,Michigan,Central,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),191.88,9,0.18,-13.32
+ORD-2023-0085,2023-04-08,2023-04-13,Standard Class,CUST-113,Liam Nelson,Consumer,United States,Worcester,Massachusetts,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,63.36,3,0.04,18.36
+ORD-2023-0086,2023-04-12,2023-04-17,Standard Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,FUR-08,Furniture,Tables,Bevis Conference Table,1248.0,3,0.35,-402.0
+ORD-2023-0087,2023-04-14,2023-04-18,Standard Class,CUST-012,William Foster,Corporate,United States,Miami,Florida,South,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,40.04,2,0.09,10.04
+ORD-2023-0088,2023-04-14,2023-04-20,Standard Class,CUST-104,Alice Price,Consumer,United States,Reno,Nevada,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,340.0,5,0.0,130.0
+ORD-2023-0089,2023-04-18,2023-04-22,Standard Class,CUST-061,Isabel Rivera,Corporate,United States,Tucson,Arizona,West,TEC-06,Technology,Machines,Epson WorkForce Printer,705.6,3,0.16,30.6
+ORD-2023-0090,2023-04-20,2023-04-26,Standard Class,CUST-082,William Usman,Corporate,United States,Colorado Springs,Colorado,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,334.08,12,0.13,82.08
+ORD-2023-0091,2023-04-21,2023-04-25,Standard Class,CUST-086,Kavya Vargas,Consumer,United States,San Antonio,Texas,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,470.4,2,0.02,134.4
+ORD-2023-0092,2023-04-21,2023-04-28,Standard Class,CUST-093,Samuel Parker,Consumer,United States,Denver,Colorado,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,232.32,12,0.12,52.32
+ORD-2023-0093,2023-04-21,2023-04-28,Standard Class,CUST-122,Liam Foster,Home Office,United States,San Francisco,California,West,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,4232.0,4,0.08,1072.0
+ORD-2023-0094,2023-04-21,2023-04-27,Standard Class,CUST-126,Zara Bennett,Consumer,United States,Savannah,Georgia,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),15.96,2,0.16,3.56
+ORD-2023-0095,2023-04-23,2023-04-27,Standard Class,CUST-084,Umar Morgan,Home Office,United States,Pittsburgh,Pennsylvania,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,123.76,2,0.09,39.76
+ORD-2023-0096,2023-04-24,2023-04-30,Standard Class,CUST-159,Tanya Bennett,Corporate,United States,Richmond,Virginia,South,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,220.8,10,0.31,10.8
+ORD-2023-0097,2023-04-24,2023-04-29,Standard Class,CUST-160,Henry Baker,Home Office,United States,Cincinnati,Ohio,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,153.0,3,0.25,27.0
+ORD-2023-0098,2023-04-25,2023-04-29,Second Class,CUST-047,Daniel Rivera,Consumer,United States,Orlando,Florida,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,109.44,8,0.24,21.44
+ORD-2023-0099,2023-04-25,2023-04-26,First Class,CUST-047,Daniel Rivera,Consumer,United States,Orlando,Florida,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,107.1,3,0.15,32.1
+ORD-2023-0100,2023-04-25,2023-04-30,Standard Class,CUST-072,Carla Carter,Home Office,United States,Los Angeles,California,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),28.5,3,0.0,9.9
+ORD-2023-0101,2023-04-26,2023-04-26,Same Day,CUST-117,Liam Sullivan,Consumer,United States,Austin,Texas,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,551.8,2,0.11,101.8
+ORD-2023-0102,2023-04-26,2023-04-30,Standard Class,CUST-132,Maya Adams,Corporate,United States,Cambridge,Massachusetts,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,408.0,6,0.0,156.0
+ORD-2023-0103,2023-04-27,2023-05-03,Standard Class,CUST-032,Zara Parker,Corporate,United States,Los Angeles,California,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),106.02,12,0.07,31.62
+ORD-2023-0104,2023-04-28,2023-05-04,Standard Class,CUST-038,Kavya Harris,Consumer,United States,Rochester,New York,East,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),71.44,2,0.06,17.44
+ORD-2023-0105,2023-05-02,2023-05-06,Second Class,CUST-033,Quinn Evans,Corporate,United States,Lafayette,Louisiana,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),27.36,3,0.04,8.76
+ORD-2023-0106,2023-05-02,2023-05-06,Standard Class,CUST-071,Kavya Zimmerman,Home Office,United States,Pittsburgh,Pennsylvania,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),66.5,7,0.0,23.1
+ORD-2023-0107,2023-05-03,2023-05-07,Second Class,CUST-075,William King,Consumer,United States,Rochester,New York,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,139.04,8,0.21,19.04
+ORD-2023-0108,2023-05-05,2023-05-10,Standard Class,CUST-041,Daniel King,Consumer,United States,New York,New York,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,122.4,2,0.1,38.4
+ORD-2023-0109,2023-05-05,2023-05-12,Standard Class,CUST-108,Tanya Carter,Consumer,United States,Portland,Oregon,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,177.48,3,0.13,51.48
+ORD-2023-0110,2023-05-05,2023-05-10,Standard Class,CUST-112,Liam Evans,Corporate,United States,Pittsburgh,Pennsylvania,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),50.73,6,0.11,13.53
+ORD-2023-0111,2023-05-06,2023-05-06,Same Day,CUST-082,William Usman,Corporate,United States,Colorado Springs,Colorado,West,TEC-05,Technology,Copiers,Canon imageCLASS Copier,2058.4,4,0.17,178.4
+ORD-2023-0112,2023-05-08,2023-05-12,Standard Class,CUST-044,Noah Parker,Corporate,United States,San Francisco,California,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,32.56,2,0.26,2.56
+ORD-2023-0113,2023-05-08,2023-05-12,Second Class,CUST-099,Samuel Rivera,Home Office,United States,Ann Arbor,Michigan,Central,TEC-06,Technology,Machines,Epson WorkForce Printer,940.8,4,0.16,40.8
+ORD-2023-0114,2023-05-10,2023-05-16,Standard Class,CUST-068,Kavya Bennett,Home Office,United States,Boston,Massachusetts,East,FUR-08,Furniture,Tables,Bevis Conference Table,1088.0,2,0.15,-12.0
+ORD-2023-0115,2023-05-11,2023-05-18,Standard Class,CUST-121,Umar Adams,Corporate,United States,Salem,Oregon,West,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,967.2,4,0.07,187.2
+ORD-2023-0116,2023-05-12,2023-05-12,Same Day,CUST-160,Henry Baker,Home Office,United States,Cincinnati,Ohio,East,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,534.6,4,0.19,62.6
+ORD-2023-0117,2023-05-13,2023-05-13,Same Day,CUST-048,Grace Usman,Consumer,United States,Kansas City,Missouri,Central,TEC-06,Technology,Machines,Epson WorkForce Printer,1232.0,5,0.12,107.0
+ORD-2023-0118,2023-05-14,2023-05-14,Same Day,CUST-006,Noah Rivera,Corporate,United States,Detroit,Michigan,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,1176.0,5,0.02,336.0
+ORD-2023-0119,2023-05-16,2023-05-18,Second Class,CUST-032,Zara Parker,Corporate,United States,Los Angeles,California,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,809.1,3,0.13,134.1
+ORD-2023-0120,2023-05-17,2023-05-21,Standard Class,CUST-021,Kavya Evans,Consumer,United States,St. Louis,Missouri,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),90.24,8,0.06,34.24
+ORD-2023-0121,2023-05-17,2023-05-18,First Class,CUST-030,Priya Jones,Home Office,United States,San Francisco,California,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),138.6,11,0.16,34.1
+ORD-2023-0122,2023-05-18,2023-05-22,Standard Class,CUST-064,Daniel Zimmerman,Consumer,United States,Denver,Colorado,West,FUR-01,Furniture,Tables,Hon Conference Table,569.4,1,0.27,-40.6
+ORD-2023-0123,2023-05-22,2023-05-24,First Class,CUST-140,Tanya Usman,Corporate,United States,Chicago,Illinois,Central,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,277.2,2,0.16,41.2
+ORD-2023-0124,2023-05-23,2023-05-24,First Class,CUST-155,Umar Reed,Home Office,United States,Las Vegas,Nevada,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,244.9,1,0.21,19.9
+ORD-2023-0125,2023-05-24,2023-05-28,Standard Class,CUST-133,Farhan Campbell,Corporate,United States,Reno,Nevada,West,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,323.7,5,0.17,63.7
+ORD-2023-0126,2023-05-25,2023-05-29,Standard Class,CUST-120,Isabel Green,Corporate,United States,Tampa,Florida,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,116.64,8,0.19,28.64
+ORD-2023-0127,2023-05-25,2023-05-31,Standard Class,CUST-156,Kavya Lopez,Consumer,United States,Naperville,Illinois,Central,FUR-07,Furniture,Tables,Global 36-inch Round Table,400.4,1,0.23,-54.6
+ORD-2023-0128,2023-05-26,2023-05-30,Second Class,CUST-097,Jacob Harris,Corporate,United States,Seattle,Washington,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,198.0,11,0.0,77.0
+ORD-2023-0129,2023-05-28,2023-06-04,Standard Class,CUST-017,Maya Reed,Home Office,United States,Madison,Wisconsin,Central,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1165.6,4,0.06,225.6
+ORD-2023-0130,2023-05-30,2023-06-03,Second Class,CUST-006,Noah Rivera,Corporate,United States,Detroit,Michigan,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,118.58,7,0.23,13.58
+ORD-2023-0131,2023-05-30,2023-06-06,Standard Class,CUST-060,Carla Young,Home Office,United States,Augusta,Georgia,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,58.8,2,0.3,8.8
+ORD-2023-0132,2023-05-31,2023-06-05,Standard Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,218.4,1,0.09,50.4
+ORD-2023-0133,2023-06-03,2023-06-09,Standard Class,CUST-076,Kavya Owens,Corporate,United States,Pittsburgh,Pennsylvania,East,TEC-06,Technology,Machines,Epson WorkForce Printer,952.0,4,0.15,52.0
+ORD-2023-0134,2023-06-05,2023-06-11,Standard Class,CUST-131,Kavya Parker,Consumer,United States,Newark,New Jersey,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),54.0,6,0.25,12.0
+ORD-2023-0135,2023-06-07,2023-06-09,Second Class,CUST-084,Umar Morgan,Home Office,United States,Pittsburgh,Pennsylvania,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,148.5,11,0.25,27.5
+ORD-2023-0136,2023-06-07,2023-06-14,Standard Class,CUST-113,Liam Nelson,Consumer,United States,Worcester,Massachusetts,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),72.2,10,0.24,10.2
+ORD-2023-0137,2023-06-08,2023-06-09,First Class,CUST-092,Quinn Carter,Corporate,United States,Eugene,Oregon,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),82.95,7,0.21,16.45
+ORD-2023-0138,2023-06-09,2023-06-10,First Class,CUST-060,Carla Young,Home Office,United States,Augusta,Georgia,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),81.7,10,0.14,19.7
+ORD-2023-0139,2023-06-09,2023-06-12,Second Class,CUST-105,Umar Diaz,Consumer,United States,Columbus,Ohio,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),48.0,5,0.2,13.0
+ORD-2023-0140,2023-06-11,2023-06-14,Second Class,CUST-082,William Usman,Corporate,United States,Colorado Springs,Colorado,West,TEC-06,Technology,Machines,Epson WorkForce Printer,884.8,4,0.21,-15.2
+ORD-2023-0141,2023-06-14,2023-06-17,Second Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),237.12,8,0.22,21.12
+ORD-2023-0142,2023-06-14,2023-06-20,Standard Class,CUST-086,Kavya Vargas,Consumer,United States,San Antonio,Texas,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),28.2,2,0.06,9.2
+ORD-2023-0143,2023-06-15,2023-06-19,Second Class,CUST-050,Victoria Parker,Consumer,United States,Houston,Texas,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,202.8,1,0.22,7.8
+ORD-2023-0144,2023-06-15,2023-06-19,Second Class,CUST-060,Carla Young,Home Office,United States,Augusta,Georgia,South,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1147.0,5,0.26,22.0
+ORD-2023-0145,2023-06-17,2023-06-22,Standard Class,CUST-027,Farhan Carter,Home Office,United States,Durham,North Carolina,South,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,454.4,2,0.29,-121.6
+ORD-2023-0146,2023-06-17,2023-06-19,First Class,CUST-047,Daniel Rivera,Consumer,United States,Orlando,Florida,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),44.65,5,0.06,13.65
+ORD-2023-0147,2023-06-20,2023-06-20,Same Day,CUST-085,William Turner,Consumer,United States,Cincinnati,Ohio,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),18.24,2,0.24,4.24
+ORD-2023-0148,2023-06-20,2023-06-20,Same Day,CUST-111,William Adams,Corporate,United States,Phoenix,Arizona,West,TEC-05,Technology,Copiers,Canon imageCLASS Copier,1860.0,3,0.0,450.0
+ORD-2023-0149,2023-06-20,2023-06-24,Standard Class,CUST-120,Isabel Green,Corporate,United States,Tampa,Florida,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,291.4,1,0.06,56.4
+ORD-2023-0150,2023-06-22,2023-06-26,Second Class,CUST-073,Olivia King,Consumer,United States,Trenton,New Jersey,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,122.88,4,0.04,38.88
+ORD-2023-0151,2023-06-25,2023-06-27,Second Class,CUST-069,Tanya Baker,Corporate,United States,Tampa,Florida,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,255.68,4,0.06,87.68
+ORD-2023-0152,2023-06-27,2023-06-29,First Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,825.0,5,0.0,235.0
+ORD-2023-0153,2023-06-29,2023-07-01,First Class,CUST-036,Kavya Turner,Home Office,United States,Springfield,Illinois,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,142.4,5,0.11,37.4
+ORD-2023-0154,2023-06-30,2023-07-06,Standard Class,CUST-109,Farhan Mitchell,Corporate,United States,Naperville,Illinois,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,79.68,3,0.17,16.68
+ORD-2023-0155,2023-07-01,2023-07-06,Standard Class,CUST-052,Samuel Owens,Corporate,United States,Boulder,Colorado,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,85.44,3,0.11,22.44
+ORD-2023-0156,2023-07-01,2023-07-02,First Class,CUST-117,Liam Sullivan,Consumer,United States,Austin,Texas,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),33.12,3,0.08,12.12
+ORD-2023-0157,2023-07-02,2023-07-04,Second Class,CUST-012,William Foster,Corporate,United States,Miami,Florida,South,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,41.36,2,0.06,11.36
+ORD-2023-0158,2023-07-04,2023-07-06,Second Class,CUST-021,Kavya Evans,Consumer,United States,St. Louis,Missouri,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),70.56,6,0.02,28.56
+ORD-2023-0159,2023-07-04,2023-07-09,Standard Class,CUST-075,William King,Consumer,United States,Rochester,New York,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,69.52,4,0.21,9.52
+ORD-2023-0160,2023-07-09,2023-07-15,Standard Class,CUST-046,Umar Baker,Corporate,United States,Miami,Florida,South,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),214.5,11,0.25,-36.3
+ORD-2023-0161,2023-07-09,2023-07-16,Standard Class,CUST-160,Henry Baker,Home Office,United States,Cincinnati,Ohio,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,134.16,2,0.14,30.16
+ORD-2023-0162,2023-07-11,2023-07-18,Standard Class,CUST-056,Kavya Price,Consumer,United States,Boulder,Colorado,West,FUR-01,Furniture,Tables,Hon Conference Table,2776.8,4,0.11,336.8
+ORD-2023-0163,2023-07-11,2023-07-14,Second Class,CUST-151,Quinn Reed,Corporate,United States,San Diego,California,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,43.12,2,0.02,13.12
+ORD-2023-0164,2023-07-14,2023-07-19,Standard Class,CUST-147,Maya Rivera,Consumer,United States,Grand Rapids,Michigan,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),48.55,7,0.27,5.15
+ORD-2023-0165,2023-07-15,2023-07-21,Standard Class,CUST-061,Isabel Rivera,Corporate,United States,Tucson,Arizona,West,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,3417.6,12,0.11,-38.4
+ORD-2023-0166,2023-07-15,2023-07-19,Standard Class,CUST-120,Isabel Green,Corporate,United States,Tampa,Florida,South,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,1433.6,7,0.36,-582.4
+ORD-2023-0167,2023-07-19,2023-07-24,Standard Class,CUST-046,Umar Baker,Corporate,United States,Miami,Florida,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),48.0,5,0.36,0.5
+ORD-2023-0168,2023-07-21,2023-07-27,Standard Class,CUST-101,Jacob Carter,Home Office,United States,Milwaukee,Wisconsin,Central,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,329.8,5,0.03,119.8
+ORD-2023-0169,2023-07-23,2023-07-27,Standard Class,CUST-047,Daniel Rivera,Consumer,United States,Orlando,Florida,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,564.2,2,0.09,94.2
+ORD-2023-0170,2023-07-23,2023-07-30,Standard Class,CUST-105,Umar Diaz,Consumer,United States,Columbus,Ohio,East,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,1139.2,4,0.11,-12.8
+ORD-2023-0171,2023-07-23,2023-07-29,Standard Class,CUST-130,Carla Evans,Consumer,United States,Cincinnati,Ohio,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,37.38,1,0.11,12.38
+ORD-2023-0172,2023-07-30,2023-08-05,Standard Class,CUST-076,Kavya Owens,Corporate,United States,Pittsburgh,Pennsylvania,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,157.92,4,0.06,57.92
+ORD-2023-0173,2023-07-31,2023-08-02,Second Class,CUST-024,Quinn Vargas,Consumer,United States,Tucson,Arizona,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),21.6,2,0.28,2.6
+ORD-2023-0174,2023-08-06,2023-08-10,Second Class,CUST-158,Farhan Owens,Consumer,United States,Dallas,Texas,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,705.6,3,0.02,201.6
+ORD-2023-0175,2023-08-08,2023-08-09,First Class,CUST-052,Samuel Owens,Corporate,United States,Boulder,Colorado,West,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,825.0,5,0.0,235.0
+ORD-2023-0176,2023-08-14,2023-08-18,Standard Class,CUST-086,Kavya Vargas,Consumer,United States,San Antonio,Texas,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,62.72,2,0.02,20.72
+ORD-2023-0177,2023-08-15,2023-08-19,Standard Class,CUST-067,Grace King,Corporate,United States,Raleigh,North Carolina,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,54.72,4,0.24,10.72
+ORD-2023-0178,2023-08-15,2023-08-21,Standard Class,CUST-111,William Adams,Corporate,United States,Phoenix,Arizona,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,216.0,12,0.0,84.0
+ORD-2023-0179,2023-08-18,2023-08-23,Standard Class,CUST-063,Zara Nelson,Consumer,United States,Columbus,Ohio,East,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1550.0,5,0.0,375.0
+ORD-2023-0180,2023-08-20,2023-08-24,Second Class,CUST-100,Daniel Parker,Corporate,United States,Detroit,Michigan,Central,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,197.88,3,0.03,71.88
+ORD-2023-0181,2023-08-23,2023-08-23,Same Day,CUST-089,Umar King,Consumer,United States,Savannah,Georgia,South,TEC-06,Technology,Machines,Epson WorkForce Printer,672.0,3,0.2,-3.0
+ORD-2023-0182,2023-08-25,2023-08-27,Second Class,CUST-021,Kavya Evans,Consumer,United States,St. Louis,Missouri,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,1029.6,4,0.01,249.6
+ORD-2023-0183,2023-08-28,2023-08-28,Same Day,CUST-149,Rosa Young,Home Office,United States,Trenton,New Jersey,East,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,825.0,5,0.0,235.0
+ORD-2023-0184,2023-08-29,2023-08-31,Second Class,CUST-135,Carla Jones,Consumer,United States,Kansas City,Missouri,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),21.36,2,0.11,7.36
+ORD-2023-0185,2023-08-31,2023-09-05,Standard Class,CUST-037,Emma Jones,Consumer,United States,Durham,North Carolina,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),26.64,3,0.26,5.64
+ORD-2023-0186,2023-09-01,2023-09-06,Standard Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),118.5,10,0.21,23.5
+ORD-2023-0187,2023-09-04,2023-09-09,Standard Class,CUST-007,Maya Nelson,Consumer,United States,Springfield,Illinois,Central,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1016.8,4,0.18,76.8
+ORD-2023-0188,2023-09-05,2023-09-07,First Class,CUST-098,Rosa Parker,Consumer,United States,Durham,North Carolina,South,TEC-06,Technology,Machines,Epson WorkForce Printer,1106.0,5,0.21,-19.0
+ORD-2023-0189,2023-09-06,2023-09-12,Standard Class,CUST-134,Farhan Usman,Consumer,United States,San Antonio,Texas,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),200.64,6,0.12,38.64
+ORD-2023-0190,2023-09-09,2023-09-16,Standard Class,CUST-056,Kavya Price,Consumer,United States,Boulder,Colorado,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,136.08,9,0.16,37.08
+ORD-2023-0191,2023-09-09,2023-09-13,Standard Class,CUST-155,Umar Reed,Home Office,United States,Las Vegas,Nevada,West,FUR-03,Furniture,Chairs,Novimex Swivel Chair,522.9,3,0.17,72.9
+ORD-2023-0192,2023-09-10,2023-09-14,Standard Class,CUST-147,Maya Rivera,Consumer,United States,Grand Rapids,Michigan,Central,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1534.5,5,0.01,359.5
+ORD-2023-0193,2023-09-11,2023-09-17,Standard Class,CUST-120,Isabel Green,Corporate,United States,Tampa,Florida,South,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,494.0,2,0.05,104.0
+ORD-2023-0194,2023-09-12,2023-09-18,Standard Class,CUST-033,Quinn Evans,Corporate,United States,Lafayette,Louisiana,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),68.16,8,0.29,12.16
+ORD-2023-0195,2023-09-12,2023-09-16,Second Class,CUST-133,Farhan Campbell,Corporate,United States,Reno,Nevada,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1140.8,4,0.08,240.8
+ORD-2023-0196,2023-09-13,2023-09-17,Standard Class,CUST-083,Quinn Zimmerman,Consumer,United States,San Antonio,Texas,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,585.9,3,0.37,-89.1
+ORD-2023-0197,2023-09-14,2023-09-17,Second Class,CUST-070,Isabel Ibrahim,Consumer,United States,Memphis,Tennessee,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,119.28,4,0.29,19.28
+ORD-2023-0198,2023-09-15,2023-09-20,Standard Class,CUST-075,William King,Consumer,United States,Rochester,New York,East,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),41.6,2,0.2,-4.0
+ORD-2023-0199,2023-09-15,2023-09-19,Second Class,CUST-094,Noah Harris,Corporate,United States,New York,New York,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,192.24,12,0.11,60.24
+ORD-2023-0200,2023-09-15,2023-09-21,Standard Class,CUST-138,Alice Vargas,Consumer,United States,Richmond,Virginia,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,134.4,4,0.2,34.4
+ORD-2023-0201,2023-09-20,2023-09-26,Standard Class,CUST-030,Priya Jones,Home Office,United States,San Francisco,California,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,40.48,2,0.08,10.48
+ORD-2023-0202,2023-09-20,2023-09-20,Same Day,CUST-111,William Adams,Corporate,United States,Phoenix,Arizona,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,960.0,4,0.0,288.0
+ORD-2023-0203,2023-09-21,2023-09-25,Standard Class,CUST-011,William Young,Home Office,United States,New York,New York,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),38.0,4,0.0,13.2
+ORD-2023-0204,2023-09-23,2023-09-28,Standard Class,CUST-156,Kavya Lopez,Consumer,United States,Naperville,Illinois,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,1008.8,4,0.03,228.8
+ORD-2023-0205,2023-09-24,2023-09-28,Second Class,CUST-055,Olivia Vargas,Consumer,United States,Cleveland,Ohio,East,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,3456.0,12,0.1,0.0
+ORD-2023-0206,2023-09-24,2023-09-25,First Class,CUST-063,Zara Nelson,Consumer,United States,Columbus,Ohio,East,TEC-06,Technology,Machines,Epson WorkForce Printer,1064.0,4,0.05,164.0
+ORD-2023-0207,2023-09-28,2023-10-05,Standard Class,CUST-075,William King,Consumer,United States,Rochester,New York,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,201.96,3,0.01,75.96
+ORD-2023-0208,2023-09-28,2023-10-02,Standard Class,CUST-122,Liam Foster,Home Office,United States,San Francisco,California,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,164.64,4,0.02,64.64
+ORD-2023-0209,2023-09-29,2023-09-30,First Class,CUST-017,Maya Reed,Home Office,United States,Madison,Wisconsin,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,35.28,2,0.02,13.28
+ORD-2023-0210,2023-10-02,2023-10-09,Standard Class,CUST-013,Rosa Carter,Corporate,United States,San Jose,California,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,190.08,6,0.01,64.08
+ORD-2023-0211,2023-10-02,2023-10-06,Standard Class,CUST-017,Maya Reed,Home Office,United States,Madison,Wisconsin,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),55.5,5,0.26,8.0
+ORD-2023-0212,2023-10-04,2023-10-08,Second Class,CUST-072,Carla Carter,Home Office,United States,Los Angeles,California,West,FUR-03,Furniture,Chairs,Novimex Swivel Chair,766.5,5,0.27,16.5
+ORD-2023-0213,2023-10-05,2023-10-07,Second Class,CUST-048,Grace Usman,Consumer,United States,Kansas City,Missouri,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,64.68,3,0.02,19.68
+ORD-2023-0214,2023-10-05,2023-10-12,Standard Class,CUST-089,Umar King,Consumer,United States,Savannah,Georgia,South,TEC-05,Technology,Copiers,Canon imageCLASS Copier,992.0,2,0.2,52.0
+ORD-2023-0215,2023-10-07,2023-10-14,Standard Class,CUST-036,Kavya Turner,Home Office,United States,Springfield,Illinois,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),41.04,6,0.28,3.84
+ORD-2023-0216,2023-10-08,2023-10-09,First Class,CUST-076,Kavya Owens,Corporate,United States,Pittsburgh,Pennsylvania,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,225.6,1,0.06,57.6
+ORD-2023-0217,2023-10-11,2023-10-18,Standard Class,CUST-023,Maya Parker,Consumer,United States,Buffalo,New York,East,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),383.04,12,0.16,59.04
+ORD-2023-0218,2023-10-11,2023-10-18,Standard Class,CUST-034,Emma Reed,Corporate,United States,Minneapolis,Minnesota,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,172.48,7,0.23,25.48
+ORD-2023-0219,2023-10-11,2023-10-13,Second Class,CUST-062,Quinn Bennett,Consumer,United States,St. Paul,Minnesota,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1147.0,5,0.26,22.0
+ORD-2023-0220,2023-10-11,2023-10-15,Standard Class,CUST-077,Noah Lopez,Consumer,United States,Spokane,Washington,West,FUR-03,Furniture,Chairs,Novimex Swivel Chair,394.8,2,0.06,94.8
+ORD-2023-0221,2023-10-12,2023-10-17,Standard Class,CUST-125,Tanya Foster,Corporate,United States,Savannah,Georgia,South,FUR-03,Furniture,Chairs,Novimex Swivel Chair,892.5,5,0.15,142.5
+ORD-2023-0222,2023-10-12,2023-10-16,Standard Class,CUST-130,Carla Evans,Consumer,United States,Cincinnati,Ohio,East,FUR-07,Furniture,Tables,Global 36-inch Round Table,858.0,3,0.45,-507.0
+ORD-2023-0223,2023-10-14,2023-10-18,Standard Class,CUST-037,Emma Jones,Consumer,United States,Durham,North Carolina,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,103.68,6,0.04,37.68
+ORD-2023-0224,2023-10-17,2023-10-24,Standard Class,CUST-114,Brian Nelson,Consumer,United States,Seattle,Washington,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,90.0,5,0.0,35.0
+ORD-2023-0225,2023-10-17,2023-10-21,Standard Class,CUST-153,Brian Young,Consumer,United States,Dallas,Texas,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),106.02,12,0.07,31.62
+ORD-2023-0226,2023-10-19,2023-10-23,Standard Class,CUST-070,Isabel Ibrahim,Consumer,United States,Memphis,Tennessee,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),72.0,6,0.2,15.0
+ORD-2023-0227,2023-10-20,2023-10-22,Second Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,TEC-05,Technology,Copiers,Canon imageCLASS Copier,1227.6,2,0.01,287.6
+ORD-2023-0228,2023-10-21,2023-10-28,Standard Class,CUST-127,Grace Sullivan,Consumer,United States,Harrisburg,Pennsylvania,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,292.4,5,0.14,82.4
+ORD-2023-0229,2023-10-22,2023-10-27,Standard Class,CUST-089,Umar King,Consumer,United States,Savannah,Georgia,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),27.36,3,0.04,8.76
+ORD-2023-0230,2023-10-23,2023-10-26,Second Class,CUST-158,Farhan Owens,Consumer,United States,Dallas,Texas,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),118.5,10,0.21,23.5
+ORD-2023-0231,2023-10-24,2023-10-28,Standard Class,CUST-107,Farhan Watson,Corporate,United States,Raleigh,North Carolina,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),25.94,3,0.09,7.34
+ORD-2023-0232,2023-10-24,2023-10-26,First Class,CUST-115,Isabel Vargas,Home Office,United States,Buffalo,New York,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,240.0,1,0.0,72.0
+ORD-2023-0233,2023-10-26,2023-10-30,Standard Class,CUST-073,Olivia King,Consumer,United States,Trenton,New Jersey,East,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),152.0,4,0.0,44.0
+ORD-2023-0234,2023-10-27,2023-11-02,Standard Class,CUST-082,William Usman,Corporate,United States,Colorado Springs,Colorado,West,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),271.44,12,0.13,-2.16
+ORD-2023-0235,2023-10-30,2023-11-04,Standard Class,CUST-030,Priya Jones,Home Office,United States,San Francisco,California,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,33.48,2,0.07,11.48
+ORD-2023-0236,2023-10-31,2023-11-02,First Class,CUST-113,Liam Nelson,Consumer,United States,Worcester,Massachusetts,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,246.48,4,0.21,38.48
+ORD-2023-0237,2023-11-01,2023-11-08,Standard Class,CUST-026,Tanya Price,Consumer,United States,Newark,New Jersey,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,86.4,3,0.1,23.4
+ORD-2023-0238,2023-11-01,2023-11-03,First Class,CUST-041,Daniel King,Consumer,United States,New York,New York,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,620.0,2,0.0,170.0
+ORD-2023-0239,2023-11-02,2023-11-04,First Class,CUST-066,Grace Owens,Consumer,United States,Eugene,Oregon,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,210.0,5,0.0,85.0
+ORD-2023-0240,2023-11-02,2023-11-05,Second Class,CUST-150,Henry Ibrahim,Corporate,United States,San Antonio,Texas,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,640.8,3,0.11,136.8
+ORD-2023-0241,2023-11-03,2023-11-09,Standard Class,CUST-136,Alice Rivera,Consumer,United States,Jacksonville,Florida,South,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,748.8,3,0.04,163.8
+ORD-2023-0242,2023-11-04,2023-11-08,Standard Class,CUST-144,Liam Harris,Corporate,United States,Boston,Massachusetts,East,TEC-05,Technology,Copiers,Canon imageCLASS Copier,1860.0,3,0.0,450.0
+ORD-2023-0243,2023-11-05,2023-11-09,Standard Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,FUR-01,Furniture,Tables,Hon Conference Table,678.6,1,0.13,68.6
+ORD-2023-0244,2023-11-05,2023-11-11,Standard Class,CUST-047,Daniel Rivera,Consumer,United States,Orlando,Florida,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),133.2,12,0.26,19.2
+ORD-2023-0245,2023-11-13,2023-11-20,Standard Class,CUST-043,Olivia Campbell,Corporate,United States,Rochester,New York,East,TEC-05,Technology,Copiers,Canon imageCLASS Copier,2207.2,4,0.11,327.2
+ORD-2023-0246,2023-11-14,2023-11-15,First Class,CUST-105,Umar Diaz,Consumer,United States,Columbus,Ohio,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1333.0,5,0.14,208.0
+ORD-2023-0247,2023-11-15,2023-11-15,Same Day,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,156.8,5,0.02,51.8
+ORD-2023-0248,2023-11-15,2023-11-22,Standard Class,CUST-153,Brian Young,Consumer,United States,Dallas,Texas,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),33.48,3,0.07,12.48
+ORD-2023-0249,2023-11-16,2023-11-18,First Class,CUST-129,Priya Green,Consumer,United States,Cambridge,Massachusetts,East,TEC-05,Technology,Copiers,Canon imageCLASS Copier,1128.4,2,0.09,188.4
+ORD-2023-0250,2023-11-16,2023-11-21,Standard Class,CUST-142,Carla Bennett,Corporate,United States,Tucson,Arizona,West,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,639.6,3,0.18,54.6
+ORD-2023-0251,2023-11-17,2023-11-19,Second Class,CUST-097,Jacob Harris,Corporate,United States,Seattle,Washington,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),109.92,13,0.11,29.32
+ORD-2023-0252,2023-11-18,2023-11-22,Second Class,CUST-007,Maya Nelson,Consumer,United States,Springfield,Illinois,Central,FUR-03,Furniture,Chairs,Novimex Swivel Chair,302.4,2,0.28,2.4
+ORD-2023-0253,2023-11-18,2023-11-22,Second Class,CUST-143,Rosa Baker,Consumer,United States,Spokane,Washington,West,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,343.2,5,0.12,83.2
+ORD-2023-0254,2023-11-20,2023-11-27,Standard Class,CUST-148,Maya Owens,Home Office,United States,Jacksonville,Florida,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),39.6,4,0.34,1.6
+ORD-2023-0255,2023-11-21,2023-11-26,Standard Class,CUST-118,Grace Diaz,Home Office,United States,Rochester,New York,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,74.76,2,0.11,24.76
+ORD-2023-0256,2023-11-22,2023-11-24,First Class,CUST-055,Olivia Vargas,Consumer,United States,Cleveland,Ohio,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),84.55,10,0.11,22.55
+ORD-2023-0257,2023-11-25,2023-12-02,Standard Class,CUST-101,Jacob Carter,Home Office,United States,Milwaukee,Wisconsin,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,30.66,1,0.27,5.66
+ORD-2023-0258,2023-11-26,2023-11-26,Same Day,CUST-010,Tanya Jones,Home Office,United States,Boulder,Colorado,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,930.0,3,0.0,225.0
+ORD-2023-0259,2023-11-28,2023-12-04,Standard Class,CUST-059,Emma Lopez,Corporate,United States,Montgomery,Alabama,South,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,855.6,4,0.31,-44.4
+ORD-2023-0260,2023-11-30,2023-12-07,Standard Class,CUST-104,Alice Price,Consumer,United States,Reno,Nevada,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),69.92,8,0.08,20.32
+ORD-2023-0261,2023-11-30,2023-12-03,Second Class,CUST-130,Carla Evans,Consumer,United States,Cincinnati,Ohio,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),25.65,3,0.1,7.05
+ORD-2023-0262,2023-12-01,2023-12-04,Second Class,CUST-006,Noah Rivera,Corporate,United States,Detroit,Michigan,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,215.8,1,0.17,20.8
+ORD-2023-0263,2023-12-01,2023-12-07,Standard Class,CUST-013,Rosa Carter,Corporate,United States,San Jose,California,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,37.38,1,0.11,12.38
+ORD-2023-0264,2023-12-03,2023-12-09,Standard Class,CUST-034,Emma Reed,Corporate,United States,Minneapolis,Minnesota,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),126.72,12,0.12,42.72
+ORD-2023-0265,2023-12-03,2023-12-06,Second Class,CUST-116,Carla Zimmerman,Consumer,United States,Cleveland,Ohio,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,66.36,2,0.21,16.36
+ORD-2023-0266,2023-12-05,2023-12-09,Standard Class,CUST-100,Daniel Parker,Corporate,United States,Detroit,Michigan,Central,TEC-06,Technology,Machines,Epson WorkForce Printer,263.2,1,0.06,38.2
+ORD-2023-0267,2023-12-07,2023-12-11,Standard Class,CUST-103,Olivia Morgan,Home Office,United States,Naperville,Illinois,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),141.12,12,0.02,57.12
+ORD-2023-0268,2023-12-07,2023-12-14,Standard Class,CUST-147,Maya Rivera,Consumer,United States,Grand Rapids,Michigan,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,162.96,4,0.03,62.96
+ORD-2023-0269,2023-12-08,2023-12-10,Second Class,CUST-102,Isabel Diaz,Corporate,United States,Houston,Texas,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,101.2,5,0.08,26.2
+ORD-2023-0270,2023-12-10,2023-12-16,Standard Class,CUST-013,Rosa Carter,Corporate,United States,San Jose,California,West,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),388.74,11,0.07,91.74
+ORD-2023-0271,2023-12-11,2023-12-17,Standard Class,CUST-034,Emma Reed,Corporate,United States,Minneapolis,Minnesota,Central,FUR-03,Furniture,Chairs,Novimex Swivel Chair,808.5,5,0.23,58.5
+ORD-2023-0272,2023-12-13,2023-12-19,Standard Class,CUST-096,Daniel Harris,Consumer,United States,Philadelphia,Pennsylvania,East,TEC-06,Technology,Machines,Epson WorkForce Printer,1400.0,5,0.0,275.0
+ORD-2023-0273,2023-12-14,2023-12-21,Standard Class,CUST-008,Rosa Zimmerman,Consumer,United States,Seattle,Washington,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,250.88,8,0.02,82.88
+ORD-2023-0274,2023-12-14,2023-12-21,Standard Class,CUST-134,Farhan Usman,Consumer,United States,San Antonio,Texas,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,83.52,3,0.13,20.52
+ORD-2023-0275,2023-12-15,2023-12-15,Same Day,CUST-062,Quinn Bennett,Consumer,United States,St. Paul,Minnesota,Central,TEC-05,Technology,Copiers,Canon imageCLASS Copier,1016.8,2,0.18,76.8
+ORD-2023-0276,2023-12-15,2023-12-22,Standard Class,CUST-124,Rosa Nelson,Corporate,United States,Dallas,Texas,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,156.8,5,0.02,51.8
+ORD-2023-0277,2023-12-16,2023-12-20,Second Class,CUST-075,William King,Consumer,United States,Rochester,New York,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,340.2,2,0.19,40.2
+ORD-2023-0278,2023-12-16,2023-12-23,Standard Class,CUST-124,Rosa Nelson,Corporate,United States,Dallas,Texas,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,87.12,4,0.01,27.12
+ORD-2023-0279,2023-12-19,2023-12-21,First Class,CUST-025,Umar Nelson,Consumer,United States,San Francisco,California,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),87.4,10,0.08,25.4
+ORD-2023-0280,2023-12-19,2023-12-26,Standard Class,CUST-114,Brian Nelson,Consumer,United States,Seattle,Washington,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,110.0,5,0.0,35.0
+ORD-2023-0281,2023-12-22,2023-12-22,Same Day,CUST-065,Isabel Young,Home Office,United States,Chicago,Illinois,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,873.6,4,0.16,93.6
+ORD-2023-0282,2023-12-22,2023-12-25,Second Class,CUST-150,Henry Ibrahim,Corporate,United States,San Antonio,Texas,Central,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,199.92,3,0.02,73.92
+ORD-2023-0283,2023-12-23,2023-12-25,First Class,CUST-109,Farhan Mitchell,Corporate,United States,Naperville,Illinois,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),234.08,7,0.12,45.08
+ORD-2023-0284,2023-12-25,2023-12-27,Second Class,CUST-014,Grace Green,Corporate,United States,Savannah,Georgia,South,TEC-06,Technology,Machines,Epson WorkForce Printer,1120.0,5,0.2,-5.0
+ORD-2023-0285,2023-12-26,2024-01-01,Standard Class,CUST-017,Maya Reed,Home Office,United States,Madison,Wisconsin,Central,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,243.36,4,0.22,35.36
+ORD-2023-0286,2023-12-26,2023-12-29,Second Class,CUST-117,Liam Sullivan,Consumer,United States,Austin,Texas,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,41.16,1,0.02,16.16
+ORD-2023-0287,2023-12-27,2023-12-31,Second Class,CUST-098,Rosa Parker,Consumer,United States,Durham,North Carolina,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),116.64,12,0.19,32.64
+ORD-2023-0288,2023-12-28,2024-01-01,Second Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,647.4,3,0.17,62.4
+ORD-2023-0289,2023-12-28,2024-01-04,Standard Class,CUST-041,Daniel King,Consumer,United States,New York,New York,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,234.0,3,0.0,78.0
+ORD-2023-0290,2023-12-29,2024-01-05,Standard Class,CUST-002,Samuel Price,Consumer,United States,Buffalo,New York,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,161.28,6,0.16,35.28
+ORD-2024-0001,2024-01-01,2024-01-07,Standard Class,CUST-082,William Usman,Corporate,United States,Colorado Springs,Colorado,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),40.51,5,0.18,8.27
+ORD-2024-0002,2024-01-02,2024-01-06,Second Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,849.42,5,0.01,235.82
+ORD-2024-0003,2024-01-02,2024-01-07,Standard Class,CUST-068,Kavya Bennett,Home Office,United States,Boston,Massachusetts,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),112.32,8,0.1,33.28
+ORD-2024-0004,2024-01-03,2024-01-07,Standard Class,CUST-153,Brian Young,Consumer,United States,Dallas,Texas,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),107.08,11,0.22,27.0
+ORD-2024-0005,2024-01-04,2024-01-07,Second Class,CUST-066,Grace Owens,Consumer,United States,Eugene,Oregon,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),48.92,4,0.02,19.8
+ORD-2024-0006,2024-01-04,2024-01-11,Standard Class,CUST-105,Umar Diaz,Consumer,United States,Columbus,Ohio,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),58.79,7,0.15,13.65
+ORD-2024-0007,2024-01-10,2024-01-13,Second Class,CUST-031,Priya Young,Corporate,United States,San Diego,California,West,FUR-08,Furniture,Tables,Bevis Conference Table,1916.93,4,0.28,-371.07
+ORD-2024-0008,2024-01-12,2024-01-14,Second Class,CUST-012,William Foster,Corporate,United States,Miami,Florida,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,783.43,3,0.19,50.23
+ORD-2024-0009,2024-01-12,2024-01-17,Standard Class,CUST-042,Kavya Young,Corporate,United States,Rochester,New York,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),78.62,7,0.1,27.66
+ORD-2024-0010,2024-01-12,2024-01-18,Standard Class,CUST-091,Umar Watson,Consumer,United States,Tacoma,Washington,West,FUR-03,Furniture,Chairs,Novimex Swivel Chair,478.3,3,0.27,10.3
+ORD-2024-0011,2024-01-12,2024-01-16,Standard Class,CUST-131,Kavya Parker,Consumer,United States,Newark,New Jersey,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),78.0,5,0.0,28.6
+ORD-2024-0012,2024-01-15,2024-01-19,Second Class,CUST-092,Quinn Carter,Corporate,United States,Eugene,Oregon,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,606.11,2,0.06,117.31
+ORD-2024-0013,2024-01-19,2024-01-23,Standard Class,CUST-070,Isabel Ibrahim,Consumer,United States,Memphis,Tennessee,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),35.07,5,0.29,2.83
+ORD-2024-0014,2024-01-20,2024-01-26,Standard Class,CUST-123,Olivia Carter,Consumer,United States,Phoenix,Arizona,West,TEC-06,Technology,Machines,Epson WorkForce Printer,1083.26,4,0.07,147.26
+ORD-2024-0015,2024-01-21,2024-01-27,Standard Class,CUST-044,Noah Parker,Corporate,United States,San Francisco,California,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1434.68,5,0.11,264.68
+ORD-2024-0016,2024-01-21,2024-01-22,First Class,CUST-071,Kavya Zimmerman,Home Office,United States,Pittsburgh,Pennsylvania,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),23.71,2,0.05,9.15
+ORD-2024-0017,2024-01-22,2024-01-26,Standard Class,CUST-022,Jacob Usman,Consumer,United States,New York,New York,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,243.28,4,0.14,68.56
+ORD-2024-0018,2024-01-22,2024-01-26,Second Class,CUST-068,Kavya Bennett,Home Office,United States,Boston,Massachusetts,East,TEC-07,Technology,Machines,Samsung 27-inch Monitor,277.26,1,0.14,32.86
+ORD-2024-0019,2024-01-24,2024-01-28,Standard Class,CUST-100,Daniel Parker,Corporate,United States,Detroit,Michigan,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),352.12,9,0.01,99.4
+ORD-2024-0020,2024-01-24,2024-01-29,Standard Class,CUST-123,Olivia Carter,Consumer,United States,Phoenix,Arizona,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,125.13,4,0.06,37.77
+ORD-2024-0021,2024-01-25,2024-01-27,Second Class,CUST-042,Kavya Young,Corporate,United States,Rochester,New York,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,48.3,3,0.14,13.98
+ORD-2024-0022,2024-01-25,2024-01-29,Standard Class,CUST-108,Tanya Carter,Consumer,United States,Portland,Oregon,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,64.56,2,0.03,20.88
+ORD-2024-0023,2024-01-25,2024-01-29,Standard Class,CUST-118,Grace Diaz,Home Office,United States,Rochester,New York,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,318.24,5,0.1,99.84
+ORD-2024-0024,2024-01-25,2024-01-31,Standard Class,CUST-148,Maya Owens,Home Office,United States,Jacksonville,Florida,South,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,76.25,1,0.06,22.17
+ORD-2024-0025,2024-01-27,2024-01-30,Second Class,CUST-058,Alice Morgan,Corporate,United States,Augusta,Georgia,South,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,4066.4,4,0.15,780.0
+ORD-2024-0026,2024-01-27,2024-02-02,Standard Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,131.41,9,0.22,28.45
+ORD-2024-0027,2024-01-30,2024-02-06,Standard Class,CUST-076,Kavya Owens,Corporate,United States,Pittsburgh,Pennsylvania,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,274.56,11,0.25,34.32
+ORD-2024-0028,2024-02-01,2024-02-06,Standard Class,CUST-001,William Campbell,Consumer,United States,Trenton,New Jersey,East,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),201.55,6,0.15,33.07
+ORD-2024-0029,2024-02-01,2024-02-04,Second Class,CUST-151,Quinn Reed,Corporate,United States,San Diego,California,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,411.59,6,0.03,149.51
+ORD-2024-0030,2024-02-03,2024-02-03,Same Day,CUST-143,Rosa Baker,Consumer,United States,Spokane,Washington,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,149.76,8,0.0,58.24
+ORD-2024-0031,2024-02-04,2024-02-10,Standard Class,CUST-041,Daniel King,Consumer,United States,New York,New York,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,56.58,2,0.15,12.9
+ORD-2024-0032,2024-02-04,2024-02-06,First Class,CUST-065,Isabel Young,Home Office,United States,Chicago,Illinois,Central,FUR-07,Furniture,Tables,Global 36-inch Round Table,1881.98,4,0.13,-10.82
+ORD-2024-0033,2024-02-08,2024-02-14,Standard Class,CUST-042,Kavya Young,Corporate,United States,Rochester,New York,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,39.31,1,0.1,13.31
+ORD-2024-0034,2024-02-08,2024-02-10,First Class,CUST-082,William Usman,Corporate,United States,Colorado Springs,Colorado,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,146.02,10,0.22,31.62
+ORD-2024-0035,2024-02-08,2024-02-14,Standard Class,CUST-085,William Turner,Consumer,United States,Cincinnati,Ohio,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),39.94,4,0.2,10.82
+ORD-2024-0036,2024-02-08,2024-02-15,Standard Class,CUST-118,Grace Diaz,Home Office,United States,Rochester,New York,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,129.73,3,0.01,51.73
+ORD-2024-0037,2024-02-09,2024-02-16,Standard Class,CUST-022,Jacob Usman,Consumer,United States,New York,New York,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),33.32,3,0.11,11.48
+ORD-2024-0038,2024-02-09,2024-02-15,Standard Class,CUST-068,Kavya Bennett,Home Office,United States,Boston,Massachusetts,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,114.4,5,0.0,36.4
+ORD-2024-0039,2024-02-10,2024-02-15,Standard Class,CUST-116,Carla Zimmerman,Consumer,United States,Cleveland,Ohio,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,33.2,1,0.24,7.2
+ORD-2024-0040,2024-02-11,2024-02-13,Second Class,CUST-084,Umar Morgan,Home Office,United States,Pittsburgh,Pennsylvania,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),88.92,9,0.0,30.89
+ORD-2024-0041,2024-02-13,2024-02-19,Standard Class,CUST-146,Emma Adams,Consumer,United States,Virginia Beach,Virginia,South,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,326.04,2,0.05,80.6
+ORD-2024-0042,2024-02-15,2024-02-22,Standard Class,CUST-078,Zara Diaz,Home Office,United States,Portland,Oregon,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,114.0,3,0.13,36.0
+ORD-2024-0043,2024-02-16,2024-02-21,Standard Class,CUST-119,Zara Carter,Consumer,United States,Birmingham,Alabama,South,FUR-03,Furniture,Chairs,Novimex Swivel Chair,155.06,1,0.29,-0.94
+ORD-2024-0044,2024-02-18,2024-02-21,Second Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,888.58,4,0.11,189.7
+ORD-2024-0045,2024-02-19,2024-02-26,Standard Class,CUST-033,Quinn Evans,Corporate,United States,Lafayette,Louisiana,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,147.89,10,0.21,33.49
+ORD-2024-0046,2024-02-19,2024-02-21,First Class,CUST-110,Olivia Sullivan,Consumer,United States,Philadelphia,Pennsylvania,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,60.82,1,0.14,17.14
+ORD-2024-0047,2024-02-21,2024-02-22,First Class,CUST-074,Zara Reed,Corporate,United States,Orlando,Florida,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,339.46,6,0.2,77.38
+ORD-2024-0048,2024-02-21,2024-02-24,Second Class,CUST-091,Umar Watson,Consumer,United States,Tacoma,Washington,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),62.15,6,0.17,18.47
+ORD-2024-0049,2024-02-24,2024-02-29,Standard Class,CUST-006,Noah Rivera,Corporate,United States,Detroit,Michigan,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,632.74,3,0.22,24.34
+ORD-2024-0050,2024-02-25,2024-02-26,First Class,CUST-085,William Turner,Consumer,United States,Cincinnati,Ohio,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),169.88,11,0.01,61.2
+ORD-2024-0051,2024-02-28,2024-03-05,Standard Class,CUST-072,Carla Carter,Home Office,United States,Los Angeles,California,West,TEC-06,Technology,Machines,Epson WorkForce Printer,777.5,3,0.11,75.5
+ORD-2024-0052,2024-02-29,2024-03-06,Standard Class,CUST-094,Noah Harris,Corporate,United States,New York,New York,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),93.6,6,0.0,34.32
+ORD-2024-0053,2024-03-01,2024-03-07,Standard Class,CUST-023,Maya Parker,Consumer,United States,Buffalo,New York,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,274.04,1,0.15,40.04
+ORD-2024-0054,2024-03-03,2024-03-05,First Class,CUST-075,William King,Consumer,United States,Rochester,New York,East,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1289.6,4,0.0,312.0
+ORD-2024-0055,2024-03-03,2024-03-09,Standard Class,CUST-080,Henry King,Consumer,United States,San Jose,California,West,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,2320.24,2,0.03,677.04
+ORD-2024-0056,2024-03-06,2024-03-10,Standard Class,CUST-007,Maya Nelson,Consumer,United States,Springfield,Illinois,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),70.35,8,0.11,18.77
+ORD-2024-0057,2024-03-06,2024-03-12,Standard Class,CUST-013,Rosa Carter,Corporate,United States,San Jose,California,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,100.21,6,0.27,6.61
+ORD-2024-0058,2024-03-06,2024-03-08,Second Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,TEC-06,Technology,Machines,Epson WorkForce Printer,1106.56,4,0.05,170.56
+ORD-2024-0059,2024-03-08,2024-03-08,Same Day,CUST-038,Kavya Harris,Consumer,United States,Rochester,New York,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,160.99,10,0.14,46.59
+ORD-2024-0060,2024-03-09,2024-03-14,Standard Class,CUST-001,William Campbell,Consumer,United States,Trenton,New Jersey,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,82.99,2,0.05,30.99
+ORD-2024-0061,2024-03-09,2024-03-14,Standard Class,CUST-049,Carla Foster,Corporate,United States,Tampa,Florida,South,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,208.67,12,0.24,21.47
+ORD-2024-0062,2024-03-10,2024-03-12,Second Class,CUST-038,Kavya Harris,Consumer,United States,Rochester,New York,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,457.81,2,0.29,-10.19
+ORD-2024-0063,2024-03-10,2024-03-16,Standard Class,CUST-039,Umar Owens,Corporate,United States,Memphis,Tennessee,South,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,141.44,5,0.15,32.24
+ORD-2024-0064,2024-03-12,2024-03-13,First Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,223.48,4,0.21,48.76
+ORD-2024-0065,2024-03-16,2024-03-20,Standard Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),202.26,11,0.32,-58.57
+ORD-2024-0066,2024-03-17,2024-03-21,Standard Class,CUST-110,Olivia Sullivan,Consumer,United States,Philadelphia,Pennsylvania,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),49.92,4,0.2,10.4
+ORD-2024-0067,2024-03-20,2024-03-21,First Class,CUST-079,Kavya Sullivan,Consumer,United States,Dallas,Texas,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,190.01,5,0.13,60.01
+ORD-2024-0068,2024-03-21,2024-03-28,Standard Class,CUST-018,Rosa Owens,Consumer,United States,San Jose,California,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,444.29,2,0.11,94.85
+ORD-2024-0069,2024-03-21,2024-03-26,Standard Class,CUST-104,Alice Price,Consumer,United States,Reno,Nevada,West,FUR-08,Furniture,Tables,Bevis Conference Table,958.46,2,0.28,-185.54
+ORD-2024-0070,2024-03-25,2024-03-27,Second Class,CUST-146,Emma Adams,Consumer,United States,Virginia Beach,Virginia,South,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),124.88,4,0.21,12.56
+ORD-2024-0071,2024-03-29,2024-03-30,First Class,CUST-077,Noah Lopez,Consumer,United States,Spokane,Washington,West,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,324.48,4,0.0,108.16
+ORD-2024-0072,2024-03-30,2024-03-31,First Class,CUST-076,Kavya Owens,Corporate,United States,Pittsburgh,Pennsylvania,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,509.39,2,0.21,41.39
+ORD-2024-0073,2024-04-01,2024-04-03,Second Class,CUST-063,Zara Nelson,Consumer,United States,Columbus,Ohio,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,80.08,5,0.3,2.08
+ORD-2024-0074,2024-04-02,2024-04-04,First Class,CUST-130,Carla Evans,Consumer,United States,Cincinnati,Ohio,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,522.29,2,0.19,54.29
+ORD-2024-0075,2024-04-04,2024-04-05,First Class,CUST-133,Farhan Campbell,Corporate,United States,Reno,Nevada,West,FUR-01,Furniture,Tables,Hon Conference Table,1119.46,2,0.31,-149.34
+ORD-2024-0076,2024-04-05,2024-04-08,Second Class,CUST-123,Olivia Carter,Consumer,United States,Phoenix,Arizona,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),81.02,10,0.18,16.54
+ORD-2024-0077,2024-04-05,2024-04-09,Standard Class,CUST-147,Maya Rivera,Consumer,United States,Grand Rapids,Michigan,Central,TEC-06,Technology,Machines,Epson WorkForce Printer,518.34,2,0.11,50.34
+ORD-2024-0078,2024-04-08,2024-04-10,Second Class,CUST-079,Kavya Sullivan,Consumer,United States,Dallas,Texas,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,1000.48,5,0.26,-13.52
+ORD-2024-0079,2024-04-08,2024-04-13,Standard Class,CUST-128,Liam Bennett,Consumer,United States,Rockville,Maryland,East,TEC-06,Technology,Machines,Epson WorkForce Printer,655.2,3,0.25,-46.8
+ORD-2024-0080,2024-04-09,2024-04-13,Standard Class,CUST-112,Liam Evans,Corporate,United States,Pittsburgh,Pennsylvania,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),28.45,3,0.04,9.11
+ORD-2024-0081,2024-04-11,2024-04-15,Second Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,166.61,10,0.11,52.21
+ORD-2024-0082,2024-04-12,2024-04-19,Standard Class,CUST-110,Olivia Sullivan,Consumer,United States,Philadelphia,Pennsylvania,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),47.92,4,0.04,18.8
+ORD-2024-0083,2024-04-13,2024-04-17,Standard Class,CUST-015,Henry Jones,Consumer,United States,Pittsburgh,Pennsylvania,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),113.57,8,0.09,34.53
+ORD-2024-0084,2024-04-13,2024-04-20,Standard Class,CUST-123,Olivia Carter,Consumer,United States,Phoenix,Arizona,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),144.14,11,0.16,35.46
+ORD-2024-0085,2024-04-14,2024-04-16,First Class,CUST-158,Farhan Owens,Consumer,United States,Dallas,Texas,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,86.49,2,0.01,34.49
+ORD-2024-0086,2024-04-15,2024-04-19,Second Class,CUST-011,William Young,Home Office,United States,New York,New York,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,988.42,4,0.01,289.54
+ORD-2024-0087,2024-04-15,2024-04-19,Standard Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,71.88,3,0.28,6.36
+ORD-2024-0088,2024-04-15,2024-04-21,Standard Class,CUST-121,Umar Adams,Corporate,United States,Salem,Oregon,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,84.74,2,0.03,32.74
+ORD-2024-0089,2024-04-15,2024-04-21,Standard Class,CUST-128,Liam Bennett,Consumer,United States,Rockville,Maryland,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,62.94,1,0.11,19.26
+ORD-2024-0090,2024-04-18,2024-04-22,Standard Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,2033.2,2,0.15,390.0
+ORD-2024-0091,2024-04-26,2024-04-26,Same Day,CUST-040,Kavya Campbell,Home Office,United States,Savannah,Georgia,South,FUR-01,Furniture,Tables,Hon Conference Table,2790.53,4,0.14,252.93
+ORD-2024-0092,2024-04-26,2024-04-28,First Class,CUST-093,Samuel Parker,Consumer,United States,Denver,Colorado,West,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,181.17,1,0.33,-21.63
+ORD-2024-0093,2024-04-30,2024-05-04,Second Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),79.14,9,0.11,21.11
+ORD-2024-0094,2024-05-01,2024-05-05,Standard Class,CUST-025,Umar Nelson,Consumer,United States,San Francisco,California,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,45.76,2,0.0,14.56
+ORD-2024-0095,2024-05-01,2024-05-03,Second Class,CUST-067,Grace King,Corporate,United States,Raleigh,North Carolina,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),27.86,3,0.06,8.52
+ORD-2024-0096,2024-05-03,2024-05-09,Standard Class,CUST-094,Noah Harris,Corporate,United States,New York,New York,East,TEC-07,Technology,Machines,Samsung 27-inch Monitor,967.2,3,0.0,234.0
+ORD-2024-0097,2024-05-05,2024-05-09,Standard Class,CUST-077,Noah Lopez,Consumer,United States,Spokane,Washington,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),34.82,3,0.07,12.98
+ORD-2024-0098,2024-05-05,2024-05-07,Second Class,CUST-104,Alice Price,Consumer,United States,Reno,Nevada,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),70.25,9,0.21,12.22
+ORD-2024-0099,2024-05-06,2024-05-10,Second Class,CUST-012,William Foster,Corporate,United States,Miami,Florida,South,FUR-01,Furniture,Tables,Hon Conference Table,1216.8,2,0.25,-52.0
+ORD-2024-0100,2024-05-06,2024-05-10,Standard Class,CUST-101,Jacob Carter,Home Office,United States,Milwaukee,Wisconsin,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,947.86,3,0.02,245.86
+ORD-2024-0101,2024-05-07,2024-05-08,First Class,CUST-096,Daniel Harris,Consumer,United States,Philadelphia,Pennsylvania,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1018.78,4,0.21,82.78
+ORD-2024-0102,2024-05-10,2024-05-14,Second Class,CUST-004,Jacob Ibrahim,Consumer,United States,Annapolis,Maryland,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),117.31,10,0.06,44.51
+ORD-2024-0103,2024-05-10,2024-05-12,First Class,CUST-044,Noah Parker,Corporate,United States,San Francisco,California,West,FUR-08,Furniture,Tables,Bevis Conference Table,512.51,1,0.23,-59.49
+ORD-2024-0104,2024-05-10,2024-05-12,Second Class,CUST-050,Victoria Parker,Consumer,United States,Houston,Texas,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),98.84,9,0.12,33.32
+ORD-2024-0105,2024-05-10,2024-05-10,Same Day,CUST-119,Zara Carter,Consumer,United States,Birmingham,Alabama,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,83.87,2,0.04,31.87
+ORD-2024-0106,2024-05-10,2024-05-12,Second Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,152.38,11,0.26,26.54
+ORD-2024-0107,2024-05-12,2024-05-12,Same Day,CUST-114,Brian Nelson,Consumer,United States,Seattle,Washington,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),40.72,3,0.13,11.08
+ORD-2024-0108,2024-05-13,2024-05-20,Standard Class,CUST-069,Tanya Baker,Corporate,United States,Tampa,Florida,South,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,201.34,11,0.2,29.74
+ORD-2024-0109,2024-05-15,2024-05-20,Standard Class,CUST-157,Zara Jones,Consumer,United States,Baltimore,Maryland,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),19.56,2,0.01,6.66
+ORD-2024-0110,2024-05-16,2024-05-19,Second Class,CUST-119,Zara Carter,Consumer,United States,Birmingham,Alabama,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,82.12,2,0.06,30.12
+ORD-2024-0111,2024-05-17,2024-05-19,First Class,CUST-110,Olivia Sullivan,Consumer,United States,Philadelphia,Pennsylvania,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),88.92,9,0.0,30.89
+ORD-2024-0112,2024-05-17,2024-05-23,Standard Class,CUST-114,Brian Nelson,Consumer,United States,Seattle,Washington,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,42.56,2,0.07,11.36
+ORD-2024-0113,2024-05-18,2024-05-19,First Class,CUST-044,Noah Parker,Corporate,United States,San Francisco,California,West,TEC-05,Technology,Copiers,Canon imageCLASS Copier,2978.98,6,0.23,46.18
+ORD-2024-0114,2024-05-20,2024-05-22,First Class,CUST-011,William Young,Home Office,United States,New York,New York,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,424.32,2,0.15,74.88
+ORD-2024-0115,2024-05-22,2024-05-24,Second Class,CUST-032,Zara Parker,Corporate,United States,Los Angeles,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),137.28,11,0.0,57.2
+ORD-2024-0116,2024-05-24,2024-05-26,First Class,CUST-054,Daniel Diaz,Home Office,United States,Miami,Florida,South,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,3265.08,3,0.09,800.28
+ORD-2024-0117,2024-05-24,2024-05-27,Second Class,CUST-061,Isabel Rivera,Corporate,United States,Tucson,Arizona,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,828.67,4,0.17,129.79
+ORD-2024-0118,2024-05-25,2024-06-01,Standard Class,CUST-023,Maya Parker,Consumer,United States,Buffalo,New York,East,TEC-06,Technology,Machines,Epson WorkForce Printer,247.52,1,0.15,13.52
+ORD-2024-0119,2024-05-28,2024-06-01,Standard Class,CUST-127,Grace Sullivan,Consumer,United States,Harrisburg,Pennsylvania,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,491.4,3,0.25,23.4
+ORD-2024-0120,2024-05-31,2024-06-04,Standard Class,CUST-076,Kavya Owens,Corporate,United States,Pittsburgh,Pennsylvania,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,332.8,10,0.0,114.4
+ORD-2024-0121,2024-05-31,2024-06-05,Standard Class,CUST-076,Kavya Owens,Corporate,United States,Pittsburgh,Pennsylvania,East,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,617.76,4,0.1,126.88
+ORD-2024-0122,2024-06-01,2024-06-03,Second Class,CUST-155,Umar Reed,Home Office,United States,Las Vegas,Nevada,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,76.88,2,0.12,24.88
+ORD-2024-0123,2024-06-02,2024-06-02,Same Day,CUST-136,Alice Rivera,Consumer,United States,Jacksonville,Florida,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),117.31,10,0.06,44.51
+ORD-2024-0124,2024-06-03,2024-06-08,Standard Class,CUST-055,Olivia Vargas,Consumer,United States,Cleveland,Ohio,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,47.74,3,0.15,13.42
+ORD-2024-0125,2024-06-05,2024-06-05,Same Day,CUST-004,Jacob Ibrahim,Consumer,United States,Annapolis,Maryland,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,218.4,5,0.0,88.4
+ORD-2024-0126,2024-06-07,2024-06-08,First Class,CUST-129,Priya Green,Consumer,United States,Cambridge,Massachusetts,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,318.24,5,0.1,99.84
+ORD-2024-0127,2024-06-08,2024-06-13,Standard Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),80.03,9,0.1,22.0
+ORD-2024-0128,2024-06-08,2024-06-12,Standard Class,CUST-105,Umar Diaz,Consumer,United States,Columbus,Ohio,East,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,458.17,3,0.11,90.01
+ORD-2024-0129,2024-06-08,2024-06-14,Standard Class,CUST-140,Tanya Usman,Corporate,United States,Chicago,Illinois,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,113.94,6,0.17,20.34
+ORD-2024-0130,2024-06-09,2024-06-11,Second Class,CUST-064,Daniel Zimmerman,Consumer,United States,Denver,Colorado,West,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),383.34,10,0.03,102.54
+ORD-2024-0131,2024-06-11,2024-06-15,Second Class,CUST-101,Jacob Carter,Home Office,United States,Milwaukee,Wisconsin,Central,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,167.61,3,0.21,36.57
+ORD-2024-0132,2024-06-12,2024-06-14,First Class,CUST-155,Umar Reed,Home Office,United States,Las Vegas,Nevada,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,68.6,1,0.03,24.92
+ORD-2024-0133,2024-06-14,2024-06-21,Standard Class,CUST-116,Carla Zimmerman,Consumer,United States,Cleveland,Ohio,East,FUR-01,Furniture,Tables,Hon Conference Table,1119.46,2,0.31,-149.34
+ORD-2024-0134,2024-06-15,2024-06-19,Second Class,CUST-123,Olivia Carter,Consumer,United States,Phoenix,Arizona,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,275.81,5,0.22,57.41
+ORD-2024-0135,2024-06-16,2024-06-16,Same Day,CUST-090,Olivia Owens,Consumer,United States,San Diego,California,West,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,381.26,5,0.06,110.86
+ORD-2024-0136,2024-06-22,2024-06-29,Standard Class,CUST-010,Tanya Jones,Home Office,United States,Boulder,Colorado,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,153.5,10,0.18,39.1
+ORD-2024-0137,2024-06-22,2024-06-24,Second Class,CUST-116,Carla Zimmerman,Consumer,United States,Cleveland,Ohio,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,153.75,8,0.16,28.95
+ORD-2024-0138,2024-06-24,2024-07-01,Standard Class,CUST-076,Kavya Owens,Corporate,United States,Pittsburgh,Pennsylvania,East,TEC-06,Technology,Machines,Epson WorkForce Printer,235.87,1,0.19,1.87
+ORD-2024-0139,2024-06-24,2024-06-25,First Class,CUST-151,Quinn Reed,Corporate,United States,San Diego,California,West,TEC-06,Technology,Machines,Epson WorkForce Printer,690.14,3,0.21,-11.86
+ORD-2024-0140,2024-06-27,2024-07-01,Standard Class,CUST-003,Brian Baker,Consumer,United States,Los Angeles,California,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,350.06,5,0.01,131.66
+ORD-2024-0141,2024-06-30,2024-07-03,Second Class,CUST-006,Noah Rivera,Corporate,United States,Detroit,Michigan,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),96.1,8,0.23,17.06
+ORD-2024-0142,2024-06-30,2024-07-06,Standard Class,CUST-036,Kavya Turner,Home Office,United States,Springfield,Illinois,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,177.55,8,0.03,52.75
+ORD-2024-0143,2024-06-30,2024-07-01,First Class,CUST-051,William Diaz,Corporate,United States,Tampa,Florida,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,477.15,2,0.26,-11.65
+ORD-2024-0144,2024-07-02,2024-07-07,Standard Class,CUST-022,Jacob Usman,Consumer,United States,New York,New York,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,227.14,1,0.09,52.42
+ORD-2024-0145,2024-07-03,2024-07-09,Standard Class,CUST-123,Olivia Carter,Consumer,United States,Phoenix,Arizona,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),37.44,3,0.0,15.6
+ORD-2024-0146,2024-07-06,2024-07-06,Same Day,CUST-064,Daniel Zimmerman,Consumer,United States,Denver,Colorado,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,535.18,2,0.17,67.18
+ORD-2024-0147,2024-07-06,2024-07-09,Second Class,CUST-096,Daniel Harris,Consumer,United States,Philadelphia,Pennsylvania,East,TEC-05,Technology,Copiers,Canon imageCLASS Copier,1721.62,3,0.11,255.22
+ORD-2024-0148,2024-07-09,2024-07-16,Standard Class,CUST-094,Noah Harris,Corporate,United States,New York,New York,East,TEC-05,Technology,Copiers,Canon imageCLASS Copier,3095.04,6,0.2,162.24
+ORD-2024-0149,2024-07-10,2024-07-12,First Class,CUST-013,Rosa Carter,Corporate,United States,San Jose,California,West,FUR-08,Furniture,Tables,Bevis Conference Table,1104.9,2,0.17,-39.1
+ORD-2024-0150,2024-07-10,2024-07-17,Standard Class,CUST-071,Kavya Zimmerman,Home Office,United States,Pittsburgh,Pennsylvania,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),73.94,6,0.21,14.66
+ORD-2024-0151,2024-07-10,2024-07-14,Second Class,CUST-135,Carla Jones,Consumer,United States,Kansas City,Missouri,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),97.34,10,0.22,24.54
+ORD-2024-0152,2024-07-11,2024-07-16,Standard Class,CUST-085,William Turner,Consumer,United States,Cincinnati,Ohio,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),75.58,9,0.15,17.55
+ORD-2024-0153,2024-07-13,2024-07-18,Standard Class,CUST-034,Emma Reed,Corporate,United States,Minneapolis,Minnesota,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1563.64,5,0.03,393.64
+ORD-2024-0154,2024-07-13,2024-07-17,Standard Class,CUST-114,Brian Nelson,Consumer,United States,Seattle,Washington,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,151.92,8,0.17,27.12
+ORD-2024-0155,2024-07-17,2024-07-19,First Class,CUST-012,William Foster,Corporate,United States,Miami,Florida,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,107.49,2,0.24,20.13
+ORD-2024-0156,2024-07-17,2024-07-23,Standard Class,CUST-045,Farhan Scott,Home Office,United States,Tacoma,Washington,West,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,332.9,2,0.03,87.46
+ORD-2024-0157,2024-07-20,2024-07-21,First Class,CUST-085,William Turner,Consumer,United States,Cincinnati,Ohio,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,41.5,1,0.05,15.5
+ORD-2024-0158,2024-07-23,2024-07-23,Same Day,CUST-007,Maya Nelson,Consumer,United States,Springfield,Illinois,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),166.61,12,0.11,48.05
+ORD-2024-0159,2024-07-24,2024-07-27,Second Class,CUST-043,Olivia Campbell,Corporate,United States,Rochester,New York,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),88.03,11,0.19,17.1
+ORD-2024-0160,2024-07-25,2024-07-25,Same Day,CUST-071,Kavya Zimmerman,Home Office,United States,Pittsburgh,Pennsylvania,East,TEC-06,Technology,Machines,Epson WorkForce Printer,524.16,2,0.1,56.16
+ORD-2024-0161,2024-07-25,2024-07-29,Second Class,CUST-118,Grace Diaz,Home Office,United States,Rochester,New York,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,619.01,2,0.04,151.01
+ORD-2024-0162,2024-07-26,2024-07-31,Standard Class,CUST-072,Carla Carter,Home Office,United States,Los Angeles,California,West,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,478.76,3,0.07,110.6
+ORD-2024-0163,2024-07-27,2024-07-31,Standard Class,CUST-056,Kavya Price,Consumer,United States,Boulder,Colorado,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,509.39,2,0.21,41.39
+ORD-2024-0164,2024-07-29,2024-08-03,Standard Class,CUST-053,Henry Sullivan,Consumer,United States,San Jose,California,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,82.12,2,0.06,30.12
+ORD-2024-0165,2024-07-29,2024-08-05,Standard Class,CUST-077,Noah Lopez,Consumer,United States,Spokane,Washington,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,99.96,6,0.11,31.32
+ORD-2024-0166,2024-08-01,2024-08-07,Standard Class,CUST-026,Tanya Price,Consumer,United States,Newark,New Jersey,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,56.16,3,0.0,21.84
+ORD-2024-0167,2024-08-01,2024-08-06,Standard Class,CUST-153,Brian Young,Consumer,United States,Dallas,Texas,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,355.1,11,0.03,114.86
+ORD-2024-0168,2024-08-03,2024-08-04,First Class,CUST-043,Olivia Campbell,Corporate,United States,Rochester,New York,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,65.52,2,0.25,13.52
+ORD-2024-0169,2024-08-04,2024-08-09,Standard Class,CUST-004,Jacob Ibrahim,Consumer,United States,Annapolis,Maryland,East,TEC-07,Technology,Machines,Samsung 27-inch Monitor,277.26,1,0.14,32.86
+ORD-2024-0170,2024-08-04,2024-08-10,Standard Class,CUST-020,Noah Baker,Consumer,United States,St. Louis,Missouri,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,172.22,10,0.08,57.82
+ORD-2024-0171,2024-08-04,2024-08-10,Standard Class,CUST-056,Kavya Price,Consumer,United States,Boulder,Colorado,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,186.7,3,0.12,55.66
+ORD-2024-0172,2024-08-04,2024-08-04,Same Day,CUST-106,Olivia Bennett,Corporate,United States,San Diego,California,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,44.37,3,0.21,10.05
+ORD-2024-0173,2024-08-06,2024-08-12,Standard Class,CUST-133,Farhan Campbell,Corporate,United States,Reno,Nevada,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,346.53,5,0.02,128.13
+ORD-2024-0174,2024-08-07,2024-08-14,Standard Class,CUST-126,Zara Bennett,Consumer,United States,Savannah,Georgia,South,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,126.98,1,0.26,4.26
+ORD-2024-0175,2024-08-08,2024-08-10,First Class,CUST-130,Carla Evans,Consumer,United States,Cincinnati,Ohio,East,TEC-06,Technology,Machines,Epson WorkForce Printer,1164.8,4,0.0,228.8
+ORD-2024-0176,2024-08-11,2024-08-16,Standard Class,CUST-032,Zara Parker,Corporate,United States,Los Angeles,California,West,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),88.69,4,0.18,-6.16
+ORD-2024-0177,2024-08-11,2024-08-15,Standard Class,CUST-048,Grace Usman,Consumer,United States,Kansas City,Missouri,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,26.96,2,0.28,4.08
+ORD-2024-0178,2024-08-12,2024-08-14,First Class,CUST-015,Henry Jones,Consumer,United States,Pittsburgh,Pennsylvania,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,982.8,5,0.1,202.8
+ORD-2024-0179,2024-08-12,2024-08-17,Standard Class,CUST-039,Umar Owens,Corporate,United States,Memphis,Tennessee,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),46.18,5,0.26,9.78
+ORD-2024-0180,2024-08-13,2024-08-17,Second Class,CUST-159,Tanya Bennett,Corporate,United States,Richmond,Virginia,South,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,200.35,7,0.14,47.47
+ORD-2024-0181,2024-08-15,2024-08-22,Standard Class,CUST-142,Carla Bennett,Corporate,United States,Tucson,Arizona,West,FUR-03,Furniture,Chairs,Novimex Swivel Chair,821.18,4,0.06,197.18
+ORD-2024-0182,2024-08-15,2024-08-22,Standard Class,CUST-156,Kavya Lopez,Consumer,United States,Naperville,Illinois,Central,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,4126.2,5,0.31,18.2
+ORD-2024-0183,2024-08-17,2024-08-24,Standard Class,CUST-033,Quinn Evans,Corporate,United States,Lafayette,Louisiana,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),89.86,9,0.2,24.34
+ORD-2024-0184,2024-08-18,2024-08-23,Standard Class,CUST-073,Olivia King,Consumer,United States,Trenton,New Jersey,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),171.6,11,0.0,62.92
+ORD-2024-0185,2024-08-20,2024-08-22,First Class,CUST-079,Kavya Sullivan,Consumer,United States,Dallas,Texas,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),102.16,11,0.06,31.23
+ORD-2024-0186,2024-08-20,2024-08-22,First Class,CUST-131,Kavya Parker,Consumer,United States,Newark,New Jersey,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,180.75,10,0.21,24.75
+ORD-2024-0187,2024-08-22,2024-08-29,Standard Class,CUST-002,Samuel Price,Consumer,United States,Buffalo,New York,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1044.58,4,0.19,108.58
+ORD-2024-0188,2024-08-22,2024-08-24,First Class,CUST-049,Carla Foster,Corporate,United States,Tampa,Florida,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),25.19,3,0.15,5.85
+ORD-2024-0189,2024-08-24,2024-08-30,Standard Class,CUST-027,Farhan Carter,Home Office,United States,Durham,North Carolina,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),32.11,5,0.35,-0.13
+ORD-2024-0190,2024-08-24,2024-08-27,Second Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,113.57,2,0.3,5.41
+ORD-2024-0191,2024-08-26,2024-08-27,First Class,CUST-124,Rosa Nelson,Corporate,United States,Dallas,Texas,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,721.97,3,0.11,113.57
+ORD-2024-0192,2024-08-27,2024-08-27,Same Day,CUST-041,Daniel King,Consumer,United States,New York,New York,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,228.76,3,0.06,66.52
+ORD-2024-0193,2024-08-27,2024-09-03,Standard Class,CUST-092,Quinn Carter,Corporate,United States,Eugene,Oregon,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,141.44,2,0.0,54.08
+ORD-2024-0194,2024-08-28,2024-09-01,Second Class,CUST-008,Rosa Zimmerman,Consumer,United States,Seattle,Washington,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1483.04,5,0.08,261.04
+ORD-2024-0195,2024-08-28,2024-08-30,First Class,CUST-152,Maya Watson,Home Office,United States,Houston,Texas,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),27.57,3,0.07,8.23
+ORD-2024-0196,2024-08-29,2024-08-31,Second Class,CUST-136,Alice Rivera,Consumer,United States,Jacksonville,Florida,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,161.74,9,0.04,58.78
+ORD-2024-0197,2024-08-30,2024-09-01,First Class,CUST-002,Samuel Price,Consumer,United States,Buffalo,New York,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),80.5,6,0.14,21.22
+ORD-2024-0198,2024-08-31,2024-09-02,Second Class,CUST-011,William Young,Home Office,United States,New York,New York,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,216.22,5,0.01,86.22
+ORD-2024-0199,2024-08-31,2024-09-04,Second Class,CUST-159,Tanya Bennett,Corporate,United States,Richmond,Virginia,South,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,211.41,11,0.16,39.81
+ORD-2024-0200,2024-09-01,2024-09-01,Same Day,CUST-015,Henry Jones,Consumer,United States,Pittsburgh,Pennsylvania,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,196.56,1,0.1,40.56
+ORD-2024-0201,2024-09-03,2024-09-06,Second Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1434.68,5,0.11,212.68
+ORD-2024-0202,2024-09-03,2024-09-04,First Class,CUST-159,Tanya Bennett,Corporate,United States,Richmond,Virginia,South,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,152.51,2,0.06,44.35
+ORD-2024-0203,2024-09-05,2024-09-09,Standard Class,CUST-058,Alice Morgan,Corporate,United States,Augusta,Georgia,South,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,219.65,10,0.04,63.65
+ORD-2024-0204,2024-09-05,2024-09-06,First Class,CUST-090,Olivia Owens,Consumer,United States,San Diego,California,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),115.44,10,0.26,16.64
+ORD-2024-0205,2024-09-06,2024-09-10,Standard Class,CUST-107,Farhan Watson,Corporate,United States,Raleigh,North Carolina,South,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,200.35,7,0.14,47.47
+ORD-2024-0206,2024-09-08,2024-09-14,Standard Class,CUST-022,Jacob Usman,Consumer,United States,New York,New York,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,96.97,3,0.26,18.97
+ORD-2024-0207,2024-09-08,2024-09-15,Standard Class,CUST-142,Carla Bennett,Corporate,United States,Tucson,Arizona,West,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),265.57,8,0.16,40.93
+ORD-2024-0208,2024-09-09,2024-09-13,Standard Class,CUST-016,Farhan Harris,Consumer,United States,San Jose,California,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,28.83,2,0.23,5.95
+ORD-2024-0209,2024-09-09,2024-09-12,Second Class,CUST-025,Umar Nelson,Consumer,United States,San Francisco,California,West,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,803.09,3,0.01,194.69
+ORD-2024-0210,2024-09-09,2024-09-12,Second Class,CUST-038,Kavya Harris,Consumer,United States,Rochester,New York,East,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1276.7,4,0.01,299.1
+ORD-2024-0211,2024-09-11,2024-09-12,First Class,CUST-126,Zara Bennett,Consumer,United States,Savannah,Georgia,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),62.4,5,0.2,13.0
+ORD-2024-0212,2024-09-11,2024-09-18,Standard Class,CUST-157,Zara Jones,Consumer,United States,Baltimore,Maryland,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,140.03,2,0.01,52.67
+ORD-2024-0213,2024-09-12,2024-09-17,Standard Class,CUST-006,Noah Rivera,Corporate,United States,Detroit,Michigan,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,878.59,4,0.12,179.71
+ORD-2024-0214,2024-09-12,2024-09-17,Standard Class,CUST-136,Alice Rivera,Consumer,United States,Jacksonville,Florida,South,TEC-04,Technology,Phones,Cisco 7941 IP Phone,788.74,4,0.21,89.86
+ORD-2024-0215,2024-09-14,2024-09-18,Standard Class,CUST-073,Olivia King,Consumer,United States,Trenton,New Jersey,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,194.48,10,0.15,38.48
+ORD-2024-0216,2024-09-17,2024-09-22,Standard Class,CUST-053,Henry Sullivan,Consumer,United States,San Jose,California,West,FUR-03,Furniture,Chairs,Novimex Swivel Chair,159.43,1,0.27,3.43
+ORD-2024-0217,2024-09-18,2024-09-19,First Class,CUST-069,Tanya Baker,Corporate,United States,Tampa,Florida,South,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,256.34,4,0.21,40.02
+ORD-2024-0218,2024-09-20,2024-09-24,Standard Class,CUST-003,Brian Baker,Consumer,United States,Los Angeles,California,West,FUR-01,Furniture,Tables,Hon Conference Table,4056.0,5,0.0,884.0
+ORD-2024-0219,2024-09-20,2024-09-25,Standard Class,CUST-158,Farhan Owens,Consumer,United States,Dallas,Texas,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),58.66,4,0.06,19.14
+ORD-2024-0220,2024-09-22,2024-09-29,Standard Class,CUST-008,Rosa Zimmerman,Consumer,United States,Seattle,Washington,West,FUR-07,Furniture,Tables,Global 36-inch Round Table,427.23,1,0.21,-45.97
+ORD-2024-0221,2024-09-22,2024-09-27,Standard Class,CUST-054,Daniel Diaz,Home Office,United States,Miami,Florida,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),131.04,10,0.16,32.24
+ORD-2024-0222,2024-09-24,2024-09-28,Standard Class,CUST-037,Emma Jones,Consumer,United States,Durham,North Carolina,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,490.05,2,0.24,1.25
+ORD-2024-0223,2024-09-25,2024-10-01,Standard Class,CUST-055,Olivia Vargas,Consumer,United States,Cleveland,Ohio,East,TEC-05,Technology,Copiers,Canon imageCLASS Copier,2166.53,4,0.16,211.33
+ORD-2024-0224,2024-09-25,2024-09-29,Standard Class,CUST-151,Quinn Reed,Corporate,United States,San Diego,California,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),69.16,7,0.0,24.02
+ORD-2024-0225,2024-09-28,2024-10-02,Standard Class,CUST-080,Henry King,Consumer,United States,San Jose,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),99.84,8,0.0,41.6
+ORD-2024-0226,2024-09-29,2024-10-03,Second Class,CUST-147,Maya Rivera,Consumer,United States,Grand Rapids,Michigan,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,315.49,12,0.21,53.41
+ORD-2024-0227,2024-09-30,2024-10-05,Standard Class,CUST-033,Quinn Evans,Corporate,United States,Lafayette,Louisiana,South,FUR-03,Furniture,Chairs,Novimex Swivel Chair,709.8,5,0.35,-70.2
+ORD-2024-0228,2024-09-30,2024-10-05,Standard Class,CUST-036,Kavya Turner,Home Office,United States,Springfield,Illinois,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,1223.04,5,0.02,349.44
+ORD-2024-0229,2024-09-30,2024-10-04,Standard Class,CUST-121,Umar Adams,Corporate,United States,Salem,Oregon,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,164.24,4,0.06,60.24
+ORD-2024-0230,2024-10-01,2024-10-06,Standard Class,CUST-021,Kavya Evans,Consumer,United States,St. Louis,Missouri,Central,TEC-06,Technology,Machines,Epson WorkForce Printer,861.95,4,0.26,-74.05
+ORD-2024-0231,2024-10-01,2024-10-06,Standard Class,CUST-130,Carla Evans,Consumer,United States,Cincinnati,Ohio,East,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,2289.66,8,0.14,-106.5
+ORD-2024-0232,2024-10-02,2024-10-05,Second Class,CUST-053,Henry Sullivan,Consumer,United States,San Jose,California,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,909.17,3,0.06,175.97
+ORD-2024-0233,2024-10-05,2024-10-06,First Class,CUST-043,Olivia Campbell,Corporate,United States,Rochester,New York,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1273.48,5,0.21,103.48
+ORD-2024-0234,2024-10-07,2024-10-09,Second Class,CUST-153,Brian Young,Consumer,United States,Dallas,Texas,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),169.88,11,0.01,61.2
+ORD-2024-0235,2024-10-08,2024-10-10,First Class,CUST-014,Grace Green,Corporate,United States,Savannah,Georgia,South,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,257.92,1,0.2,23.92
+ORD-2024-0236,2024-10-08,2024-10-08,Same Day,CUST-020,Noah Baker,Consumer,United States,St. Louis,Missouri,Central,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),128.17,6,0.21,-14.1
+ORD-2024-0237,2024-10-10,2024-10-17,Standard Class,CUST-102,Isabel Diaz,Corporate,United States,Houston,Texas,Central,TEC-07,Technology,Machines,Samsung 27-inch Monitor,851.14,3,0.12,117.94
+ORD-2024-0238,2024-10-11,2024-10-15,Standard Class,CUST-035,Maya Foster,Consumer,United States,Minneapolis,Minnesota,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,400.19,2,0.26,-5.41
+ORD-2024-0239,2024-10-12,2024-10-16,Second Class,CUST-043,Olivia Campbell,Corporate,United States,Rochester,New York,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,257.42,4,0.09,82.7
+ORD-2024-0240,2024-10-13,2024-10-14,First Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,288.29,2,0.16,42.85
+ORD-2024-0241,2024-10-13,2024-10-18,Standard Class,CUST-146,Emma Adams,Consumer,United States,Virginia Beach,Virginia,South,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,1654.02,7,0.29,-442.62
+ORD-2024-0242,2024-10-13,2024-10-19,Standard Class,CUST-151,Quinn Reed,Corporate,United States,San Diego,California,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),188.6,13,0.07,60.16
+ORD-2024-0243,2024-10-14,2024-10-17,Second Class,CUST-001,William Campbell,Consumer,United States,Trenton,New Jersey,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,161.62,1,0.26,5.62
+ORD-2024-0244,2024-10-14,2024-10-15,First Class,CUST-041,Daniel King,Consumer,United States,New York,New York,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,200.35,7,0.14,47.47
+ORD-2024-0245,2024-10-16,2024-10-18,First Class,CUST-066,Grace Owens,Consumer,United States,Eugene,Oregon,West,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,905.84,5,0.33,-108.16
+ORD-2024-0246,2024-10-16,2024-10-21,Standard Class,CUST-124,Rosa Nelson,Corporate,United States,Dallas,Texas,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),27.71,3,0.26,5.87
+ORD-2024-0247,2024-10-18,2024-10-20,Second Class,CUST-157,Zara Jones,Consumer,United States,Baltimore,Maryland,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,214.66,1,0.14,39.94
+ORD-2024-0248,2024-10-21,2024-10-25,Standard Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),102.16,11,0.06,31.23
+ORD-2024-0249,2024-10-23,2024-10-24,First Class,CUST-055,Olivia Vargas,Consumer,United States,Cleveland,Ohio,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,239.62,9,0.2,43.06
+ORD-2024-0250,2024-10-25,2024-11-01,Standard Class,CUST-036,Kavya Turner,Home Office,United States,Springfield,Illinois,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,94.35,3,0.28,16.35
+ORD-2024-0251,2024-10-25,2024-10-27,Second Class,CUST-054,Daniel Diaz,Home Office,United States,Miami,Florida,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,34.07,2,0.09,11.19
+ORD-2024-0252,2024-10-25,2024-10-25,Same Day,CUST-117,Liam Sullivan,Consumer,United States,Austin,Texas,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),292.45,10,0.26,11.65
+ORD-2024-0253,2024-10-26,2024-10-30,Standard Class,CUST-153,Brian Young,Consumer,United States,Dallas,Texas,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,107.45,7,0.18,27.37
+ORD-2024-0254,2024-10-29,2024-10-31,First Class,CUST-016,Farhan Harris,Consumer,United States,San Jose,California,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,280.05,4,0.01,105.33
+ORD-2024-0255,2024-10-30,2024-11-04,Standard Class,CUST-158,Farhan Owens,Consumer,United States,Dallas,Texas,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),308.26,10,0.22,27.46
+ORD-2024-0256,2024-11-01,2024-11-07,Standard Class,CUST-059,Emma Lopez,Corporate,United States,Montgomery,Alabama,South,TEC-04,Technology,Phones,Cisco 7941 IP Phone,469.25,2,0.06,119.81
+ORD-2024-0257,2024-11-02,2024-11-09,Standard Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1121.95,4,0.13,144.35
+ORD-2024-0258,2024-11-02,2024-11-09,Standard Class,CUST-147,Maya Rivera,Consumer,United States,Grand Rapids,Michigan,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),57.4,7,0.17,12.26
+ORD-2024-0259,2024-11-03,2024-11-08,Standard Class,CUST-067,Grace King,Corporate,United States,Raleigh,North Carolina,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,198.02,4,0.3,23.3
+ORD-2024-0260,2024-11-07,2024-11-11,Standard Class,CUST-033,Quinn Evans,Corporate,United States,Lafayette,Louisiana,South,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,576.58,4,0.16,85.7
+ORD-2024-0261,2024-11-07,2024-11-11,Second Class,CUST-127,Grace Sullivan,Consumer,United States,Harrisburg,Pennsylvania,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,81.12,1,0.0,27.04
+ORD-2024-0262,2024-11-08,2024-11-09,First Class,CUST-160,Henry Baker,Home Office,United States,Cincinnati,Ohio,East,TEC-07,Technology,Machines,Samsung 27-inch Monitor,309.5,1,0.04,65.1
+ORD-2024-0263,2024-11-09,2024-11-14,Standard Class,CUST-094,Noah Harris,Corporate,United States,New York,New York,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1144.52,5,0.29,-25.48
+ORD-2024-0264,2024-11-09,2024-11-14,Standard Class,CUST-111,William Adams,Corporate,United States,Phoenix,Arizona,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,399.36,12,0.0,137.28
+ORD-2024-0265,2024-11-11,2024-11-15,Standard Class,CUST-055,Olivia Vargas,Consumer,United States,Cleveland,Ohio,East,TEC-05,Technology,Copiers,Canon imageCLASS Copier,1109.06,2,0.14,131.46
+ORD-2024-0266,2024-11-11,2024-11-11,Same Day,CUST-083,Quinn Zimmerman,Consumer,United States,San Antonio,Texas,Central,FUR-08,Furniture,Tables,Bevis Conference Table,1943.55,4,0.27,-344.45
+ORD-2024-0267,2024-11-12,2024-11-17,Standard Class,CUST-078,Zara Diaz,Home Office,United States,Portland,Oregon,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1321.84,5,0.18,99.84
+ORD-2024-0268,2024-11-13,2024-11-19,Standard Class,CUST-150,Henry Ibrahim,Corporate,United States,San Antonio,Texas,Central,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,63.27,1,0.22,9.19
+ORD-2024-0269,2024-11-14,2024-11-20,Standard Class,CUST-058,Alice Morgan,Corporate,United States,Augusta,Georgia,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,179.71,12,0.2,42.43
+ORD-2024-0270,2024-11-14,2024-11-19,Standard Class,CUST-078,Zara Diaz,Home Office,United States,Portland,Oregon,West,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),167.65,10,0.38,-69.47
+ORD-2024-0271,2024-11-14,2024-11-19,Standard Class,CUST-124,Rosa Nelson,Corporate,United States,Dallas,Texas,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1176.76,5,0.27,6.76
+ORD-2024-0272,2024-11-14,2024-11-16,Second Class,CUST-134,Farhan Usman,Consumer,United States,San Antonio,Texas,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),79.14,9,0.11,21.11
+ORD-2024-0273,2024-11-15,2024-11-15,Same Day,CUST-004,Jacob Ibrahim,Consumer,United States,Annapolis,Maryland,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,126.36,9,0.25,23.4
+ORD-2024-0274,2024-11-17,2024-11-18,First Class,CUST-009,Priya Reed,Home Office,United States,Jacksonville,Florida,South,TEC-06,Technology,Machines,Epson WorkForce Printer,264.99,1,0.09,30.99
+ORD-2024-0275,2024-11-17,2024-11-24,Standard Class,CUST-020,Noah Baker,Consumer,United States,St. Louis,Missouri,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),174.1,12,0.07,55.54
+ORD-2024-0276,2024-11-18,2024-11-25,Standard Class,CUST-056,Kavya Price,Consumer,United States,Boulder,Colorado,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,395.37,12,0.01,133.29
+ORD-2024-0277,2024-11-21,2024-11-23,Second Class,CUST-080,Henry King,Consumer,United States,San Jose,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),86.86,8,0.13,28.62
+ORD-2024-0278,2024-11-21,2024-11-26,Standard Class,CUST-117,Liam Sullivan,Consumer,United States,Austin,Texas,Central,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,205.8,3,0.03,74.76
+ORD-2024-0279,2024-11-22,2024-11-28,Standard Class,CUST-053,Henry Sullivan,Consumer,United States,San Jose,California,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,998.4,4,0.0,299.52
+ORD-2024-0280,2024-11-22,2024-11-28,Standard Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,3300.96,4,0.31,14.56
+ORD-2024-0281,2024-11-24,2024-11-25,First Class,CUST-105,Umar Diaz,Consumer,United States,Columbus,Ohio,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,188.7,12,0.16,51.42
+ORD-2024-0282,2024-11-25,2024-11-27,First Class,CUST-002,Samuel Price,Consumer,United States,Buffalo,New York,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,327.6,2,0.25,15.6
+ORD-2024-0283,2024-11-25,2024-11-29,Standard Class,CUST-104,Alice Price,Consumer,United States,Reno,Nevada,West,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),152.15,5,0.23,11.75
+ORD-2024-0284,2024-11-26,2024-12-01,Standard Class,CUST-039,Umar Owens,Corporate,United States,Memphis,Tennessee,South,TEC-05,Technology,Copiers,Canon imageCLASS Copier,1160.64,2,0.1,183.04
+ORD-2024-0285,2024-11-26,2024-11-30,Standard Class,CUST-088,Olivia Price,Corporate,United States,Houston,Texas,Central,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,137.2,2,0.03,49.84
+ORD-2024-0286,2024-11-30,2024-12-04,Standard Class,CUST-093,Samuel Parker,Consumer,United States,Denver,Colorado,West,FUR-01,Furniture,Tables,Hon Conference Table,721.97,1,0.11,87.57
+ORD-2024-0287,2024-12-01,2024-12-05,Standard Class,CUST-062,Quinn Bennett,Consumer,United States,St. Paul,Minnesota,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,496.5,2,0.23,28.5
+ORD-2024-0288,2024-12-01,2024-12-05,Standard Class,CUST-093,Samuel Parker,Consumer,United States,Denver,Colorado,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),66.64,6,0.11,22.96
+ORD-2024-0289,2024-12-04,2024-12-06,Second Class,CUST-009,Priya Reed,Home Office,United States,Jacksonville,Florida,South,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,956.8,1,0.2,135.2
+ORD-2024-0290,2024-12-05,2024-12-11,Standard Class,CUST-141,Victoria Bennett,Corporate,United States,Tucson,Arizona,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,998.4,4,0.0,299.52
+ORD-2024-0291,2024-12-06,2024-12-13,Standard Class,CUST-012,William Foster,Corporate,United States,Miami,Florida,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),48.02,6,0.19,9.33
+ORD-2024-0292,2024-12-06,2024-12-12,Standard Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,56.97,3,0.17,10.17
+ORD-2024-0293,2024-12-06,2024-12-07,First Class,CUST-046,Umar Baker,Corporate,United States,Miami,Florida,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,715.73,3,0.26,-17.47
+ORD-2024-0294,2024-12-06,2024-12-10,Standard Class,CUST-069,Tanya Baker,Corporate,United States,Tampa,Florida,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),66.64,6,0.11,22.96
+ORD-2024-0295,2024-12-06,2024-12-09,Second Class,CUST-073,Olivia King,Consumer,United States,Trenton,New Jersey,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,347.78,11,0.05,107.54
+ORD-2024-0296,2024-12-06,2024-12-12,Standard Class,CUST-084,Umar Morgan,Home Office,United States,Pittsburgh,Pennsylvania,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,198.83,11,0.21,27.23
+ORD-2024-0297,2024-12-06,2024-12-10,Standard Class,CUST-109,Farhan Mitchell,Corporate,United States,Naperville,Illinois,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,768.77,4,0.23,69.89
+ORD-2024-0298,2024-12-07,2024-12-14,Standard Class,CUST-009,Priya Reed,Home Office,United States,Jacksonville,Florida,South,TEC-05,Technology,Copiers,Canon imageCLASS Copier,967.2,2,0.25,-10.4
+ORD-2024-0299,2024-12-07,2024-12-11,Standard Class,CUST-011,William Young,Home Office,United States,New York,New York,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,129.73,3,0.01,51.73
+ORD-2024-0300,2024-12-09,2024-12-13,Standard Class,CUST-046,Umar Baker,Corporate,United States,Miami,Florida,South,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,84.66,5,0.26,6.66
+ORD-2024-0301,2024-12-09,2024-12-12,Second Class,CUST-051,William Diaz,Corporate,United States,Tampa,Florida,South,FUR-08,Furniture,Tables,Bevis Conference Table,1018.37,3,0.49,-697.63
+ORD-2024-0302,2024-12-10,2024-12-11,First Class,CUST-080,Henry King,Consumer,United States,San Jose,California,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,293.49,5,0.17,75.09
+ORD-2024-0303,2024-12-11,2024-12-17,Standard Class,CUST-046,Umar Baker,Corporate,United States,Miami,Florida,South,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,885.46,6,0.14,149.14
+ORD-2024-0304,2024-12-11,2024-12-15,Standard Class,CUST-057,Samuel Adams,Corporate,United States,Los Angeles,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),117.31,10,0.06,44.51
+ORD-2024-0305,2024-12-11,2024-12-13,Second Class,CUST-101,Jacob Carter,Home Office,United States,Milwaukee,Wisconsin,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),115.44,10,0.26,16.64
+ORD-2024-0306,2024-12-12,2024-12-19,Standard Class,CUST-096,Daniel Harris,Consumer,United States,Philadelphia,Pennsylvania,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,655.2,3,0.0,187.2
+ORD-2024-0307,2024-12-13,2024-12-14,First Class,CUST-044,Noah Parker,Corporate,United States,San Francisco,California,West,FUR-08,Furniture,Tables,Bevis Conference Table,2396.16,5,0.28,-463.84
+ORD-2024-0308,2024-12-13,2024-12-15,First Class,CUST-107,Farhan Watson,Corporate,United States,Raleigh,North Carolina,South,FUR-07,Furniture,Tables,Global 36-inch Round Table,1379.04,3,0.15,-40.56
+ORD-2024-0309,2024-12-14,2024-12-16,First Class,CUST-081,Brian King,Consumer,United States,Grand Rapids,Michigan,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,197.39,1,0.27,-5.41
+ORD-2024-0310,2024-12-15,2024-12-21,Standard Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,TEC-06,Technology,Machines,Epson WorkForce Printer,1150.24,5,0.21,-19.76
+ORD-2024-0311,2024-12-16,2024-12-22,Standard Class,CUST-154,Farhan King,Consumer,United States,Baltimore,Maryland,East,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),124.88,4,0.21,12.56
+ORD-2024-0312,2024-12-17,2024-12-24,Standard Class,CUST-062,Quinn Bennett,Consumer,United States,St. Paul,Minnesota,Central,FUR-08,Furniture,Tables,Bevis Conference Table,958.46,2,0.28,-185.54
+ORD-2024-0313,2024-12-17,2024-12-21,Second Class,CUST-111,William Adams,Corporate,United States,Phoenix,Arizona,West,FUR-07,Furniture,Tables,Global 36-inch Round Table,1168.13,3,0.28,-251.47
+ORD-2024-0314,2024-12-18,2024-12-20,First Class,CUST-034,Emma Reed,Corporate,United States,Minneapolis,Minnesota,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,68.89,4,0.08,23.13
+ORD-2024-0315,2024-12-19,2024-12-24,Standard Class,CUST-073,Olivia King,Consumer,United States,Trenton,New Jersey,East,TEC-06,Technology,Machines,Epson WorkForce Printer,273.73,1,0.06,39.73
+ORD-2024-0316,2024-12-20,2024-12-24,Standard Class,CUST-121,Umar Adams,Corporate,United States,Salem,Oregon,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1241.24,5,0.23,71.24
+ORD-2024-0317,2024-12-21,2024-12-28,Standard Class,CUST-011,William Young,Home Office,United States,New York,New York,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,136.14,7,0.15,26.94
+ORD-2024-0318,2024-12-21,2024-12-21,Same Day,CUST-068,Kavya Bennett,Home Office,United States,Boston,Massachusetts,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),24.96,2,0.2,5.2
+ORD-2024-0319,2024-12-21,2024-12-24,Second Class,CUST-142,Carla Bennett,Corporate,United States,Tucson,Arizona,West,FUR-09,Furniture,Bookcases,Riverside Oak Bookcase,733.82,3,0.16,-8.74
+ORD-2024-0320,2024-12-24,2024-12-26,First Class,CUST-128,Liam Bennett,Consumer,United States,Rockville,Maryland,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,283.92,5,0.3,13.52
+ORD-2024-0321,2024-12-26,2025-01-02,Standard Class,CUST-048,Grace Usman,Consumer,United States,Kansas City,Missouri,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),164.74,12,0.12,46.18
+ORD-2024-0322,2024-12-27,2024-12-29,First Class,CUST-072,Carla Carter,Home Office,United States,Los Angeles,California,West,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,1081.6,4,0.0,270.4
+ORD-2024-0323,2024-12-27,2024-12-30,Second Class,CUST-148,Maya Owens,Home Office,United States,Jacksonville,Florida,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),159.12,12,0.15,40.56
+ORD-2024-0324,2024-12-28,2024-12-31,Second Class,CUST-090,Olivia Owens,Consumer,United States,San Diego,California,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,252.6,12,0.08,65.4
+ORD-2024-0325,2024-12-29,2024-12-31,Second Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),30.26,2,0.03,10.5
+ORD-2024-0326,2024-12-29,2025-01-02,Standard Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),351.73,10,0.11,70.93
+ORD-2024-0327,2024-12-30,2025-01-04,Standard Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),80.5,6,0.14,21.22
+ORD-2024-0328,2024-12-31,2025-01-04,Second Class,CUST-006,Noah Rivera,Corporate,United States,Detroit,Michigan,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,214.91,6,0.18,58.91
+ORD-2024-0329,2024-12-31,2025-01-03,Second Class,CUST-029,Samuel Usman,Consumer,United States,Knoxville,Tennessee,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,214.99,4,0.24,40.27
+ORD-2024-0330,2024-12-31,2025-01-03,Second Class,CUST-151,Quinn Reed,Corporate,United States,San Diego,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),65.15,6,0.13,21.47
+ORD-2025-0001,2025-01-02,2025-01-06,Standard Class,CUST-090,Olivia Owens,Consumer,United States,San Diego,California,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,68.36,2,0.02,22.58
+ORD-2025-0002,2025-01-02,2025-01-02,Same Day,CUST-104,Alice Price,Consumer,United States,Reno,Nevada,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,91.56,2,0.0,37.06
+ORD-2025-0003,2025-01-02,2025-01-03,First Class,CUST-114,Brian Nelson,Consumer,United States,Seattle,Washington,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),63.44,5,0.03,25.29
+ORD-2025-0004,2025-01-03,2025-01-08,Standard Class,CUST-120,Isabel Green,Corporate,United States,Tampa,Florida,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,719.73,3,0.29,-48.72
+ORD-2025-0005,2025-01-05,2025-01-06,First Class,CUST-155,Umar Reed,Home Office,United States,Las Vegas,Nevada,West,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,620.86,2,0.11,-6.98
+ORD-2025-0006,2025-01-07,2025-01-09,Second Class,CUST-069,Tanya Baker,Corporate,United States,Tampa,Florida,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),150.91,13,0.29,16.29
+ORD-2025-0007,2025-01-07,2025-01-14,Standard Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,620.65,3,0.27,-17.0
+ORD-2025-0008,2025-01-07,2025-01-14,Standard Class,CUST-148,Maya Owens,Home Office,United States,Jacksonville,Florida,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,77.83,2,0.15,23.33
+ORD-2025-0009,2025-01-08,2025-01-14,Standard Class,CUST-159,Tanya Bennett,Corporate,United States,Richmond,Virginia,South,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,2542.75,9,0.19,-282.53
+ORD-2025-0010,2025-01-09,2025-01-12,Second Class,CUST-037,Emma Jones,Consumer,United States,Durham,North Carolina,South,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,854.29,5,0.05,211.19
+ORD-2025-0011,2025-01-09,2025-01-15,Standard Class,CUST-107,Farhan Watson,Corporate,United States,Raleigh,North Carolina,South,FUR-03,Furniture,Chairs,Novimex Swivel Chair,927.05,5,0.19,109.55
+ORD-2025-0012,2025-01-09,2025-01-15,Standard Class,CUST-152,Maya Watson,Home Office,United States,Houston,Texas,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,58.99,3,0.18,9.94
+ORD-2025-0013,2025-01-10,2025-01-15,Standard Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,1065.58,4,0.06,215.38
+ORD-2025-0014,2025-01-10,2025-01-15,Standard Class,CUST-060,Carla Young,Home Office,United States,Augusta,Georgia,South,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,764.63,1,0.39,-96.47
+ORD-2025-0015,2025-01-10,2025-01-15,Standard Class,CUST-114,Brian Nelson,Consumer,United States,Seattle,Washington,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,44.41,1,0.03,17.16
+ORD-2025-0016,2025-01-10,2025-01-15,Standard Class,CUST-120,Isabel Green,Corporate,United States,Tampa,Florida,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,55.33,3,0.06,19.36
+ORD-2025-0017,2025-01-11,2025-01-11,Same Day,CUST-135,Carla Jones,Consumer,United States,Kansas City,Missouri,Central,TEC-06,Technology,Machines,Epson WorkForce Printer,952.22,4,0.22,-28.78
+ORD-2025-0018,2025-01-12,2025-01-18,Standard Class,CUST-106,Olivia Bennett,Corporate,United States,San Diego,California,West,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,277.73,1,0.02,65.18
+ORD-2025-0019,2025-01-13,2025-01-20,Standard Class,CUST-021,Kavya Evans,Consumer,United States,St. Louis,Missouri,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,189.44,10,0.21,25.94
+ORD-2025-0020,2025-01-14,2025-01-20,Standard Class,CUST-004,Jacob Ibrahim,Consumer,United States,Annapolis,Maryland,East,FUR-08,Furniture,Tables,Bevis Conference Table,1653.31,3,0.21,-145.19
+ORD-2025-0021,2025-01-15,2025-01-20,Standard Class,CUST-016,Farhan Harris,Consumer,United States,San Jose,California,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,932.6,4,0.31,-48.4
+ORD-2025-0022,2025-01-15,2025-01-15,Same Day,CUST-155,Umar Reed,Home Office,United States,Las Vegas,Nevada,West,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,1704.76,2,0.32,-17.44
+ORD-2025-0023,2025-01-16,2025-01-20,Standard Class,CUST-052,Samuel Owens,Corporate,United States,Boulder,Colorado,West,TEC-05,Technology,Copiers,Canon imageCLASS Copier,2027.4,3,0.0,490.5
+ORD-2025-0024,2025-01-16,2025-01-19,Second Class,CUST-121,Umar Adams,Corporate,United States,Salem,Oregon,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,326.48,12,0.22,51.8
+ORD-2025-0025,2025-01-17,2025-01-19,First Class,CUST-078,Zara Diaz,Home Office,United States,Portland,Oregon,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,129.25,7,0.23,14.8
+ORD-2025-0026,2025-01-20,2025-01-21,First Class,CUST-014,Grace Green,Corporate,United States,Savannah,Georgia,South,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,507.18,3,0.06,121.32
+ORD-2025-0027,2025-01-20,2025-01-23,Second Class,CUST-100,Daniel Parker,Corporate,United States,Detroit,Michigan,Central,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,220.14,3,0.01,82.8
+ORD-2025-0028,2025-01-21,2025-01-23,First Class,CUST-068,Kavya Bennett,Home Office,United States,Boston,Massachusetts,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1067.76,4,0.21,86.76
+ORD-2025-0029,2025-01-21,2025-01-22,First Class,CUST-150,Henry Ibrahim,Corporate,United States,San Antonio,Texas,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,1294.92,5,0.01,379.32
+ORD-2025-0030,2025-01-22,2025-01-27,Standard Class,CUST-004,Jacob Ibrahim,Consumer,United States,Annapolis,Maryland,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,209.98,7,0.14,49.75
+ORD-2025-0031,2025-01-23,2025-01-29,Standard Class,CUST-056,Kavya Price,Consumer,United States,Boulder,Colorado,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),24.54,3,0.21,4.27
+ORD-2025-0032,2025-01-23,2025-01-24,First Class,CUST-075,William King,Consumer,United States,Rochester,New York,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,39.24,2,0.0,15.26
+ORD-2025-0033,2025-01-25,2025-01-27,First Class,CUST-020,Noah Baker,Consumer,United States,St. Louis,Missouri,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,75.99,2,0.17,21.49
+ORD-2025-0034,2025-01-25,2025-01-26,First Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),58.4,6,0.06,17.85
+ORD-2025-0035,2025-01-28,2025-02-02,Standard Class,CUST-013,Rosa Carter,Corporate,United States,San Jose,California,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),105.29,7,0.08,32.81
+ORD-2025-0036,2025-01-28,2025-02-03,Standard Class,CUST-139,Umar Jones,Consumer,United States,Spokane,Washington,West,FUR-07,Furniture,Tables,Global 36-inch Round Table,476.11,1,0.16,-19.84
+ORD-2025-0037,2025-01-29,2025-01-29,Same Day,CUST-070,Isabel Ibrahim,Consumer,United States,Memphis,Tennessee,South,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,187.04,1,0.34,-25.51
+ORD-2025-0038,2025-02-02,2025-02-07,Standard Class,CUST-001,William Campbell,Consumer,United States,Trenton,New Jersey,East,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),397.63,12,0.2,44.47
+ORD-2025-0039,2025-02-03,2025-02-07,Standard Class,CUST-081,Brian King,Consumer,United States,Grand Rapids,Michigan,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,186.08,8,0.03,55.28
+ORD-2025-0040,2025-02-03,2025-02-04,First Class,CUST-103,Olivia Morgan,Home Office,United States,Naperville,Illinois,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,179.13,11,0.17,47.24
+ORD-2025-0041,2025-02-05,2025-02-09,Standard Class,CUST-039,Umar Owens,Corporate,United States,Memphis,Tennessee,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,169.39,5,0.26,33.14
+ORD-2025-0042,2025-02-05,2025-02-10,Standard Class,CUST-051,William Diaz,Corporate,United States,Tampa,Florida,South,FUR-03,Furniture,Chairs,Novimex Swivel Chair,858.38,5,0.25,40.88
+ORD-2025-0043,2025-02-06,2025-02-07,First Class,CUST-030,Priya Jones,Home Office,United States,San Francisco,California,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1317.81,5,0.22,37.06
+ORD-2025-0044,2025-02-07,2025-02-07,Same Day,CUST-114,Brian Nelson,Consumer,United States,Seattle,Washington,West,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,502.27,2,0.28,-125.57
+ORD-2025-0045,2025-02-10,2025-02-14,Standard Class,CUST-059,Emma Lopez,Corporate,United States,Montgomery,Alabama,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,315.01,5,0.15,86.11
+ORD-2025-0046,2025-02-11,2025-02-16,Standard Class,CUST-108,Tanya Carter,Consumer,United States,Portland,Oregon,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),60.82,4,0.07,19.4
+ORD-2025-0047,2025-02-15,2025-02-20,Standard Class,CUST-059,Emma Lopez,Corporate,United States,Montgomery,Alabama,South,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),397.63,10,0.04,103.33
+ORD-2025-0048,2025-02-15,2025-02-21,Standard Class,CUST-080,Henry King,Consumer,United States,San Jose,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),52.32,4,0.0,21.8
+ORD-2025-0049,2025-02-16,2025-02-23,Standard Class,CUST-063,Zara Nelson,Consumer,United States,Columbus,Ohio,East,FUR-01,Furniture,Tables,Hon Conference Table,1105.26,2,0.35,-224.54
+ORD-2025-0050,2025-02-17,2025-02-19,Second Class,CUST-030,Priya Jones,Home Office,United States,San Francisco,California,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,211.02,10,0.12,47.52
+ORD-2025-0051,2025-02-18,2025-02-18,Same Day,CUST-009,Priya Reed,Home Office,United States,Jacksonville,Florida,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),39.76,4,0.04,12.73
+ORD-2025-0052,2025-02-18,2025-02-24,Standard Class,CUST-052,Samuel Owens,Corporate,United States,Boulder,Colorado,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,1020.24,5,0.22,104.64
+ORD-2025-0053,2025-02-20,2025-02-26,Standard Class,CUST-074,Zara Reed,Corporate,United States,Orlando,Florida,South,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,285.67,9,0.09,79.66
+ORD-2025-0054,2025-02-21,2025-02-28,Standard Class,CUST-101,Jacob Carter,Home Office,United States,Milwaukee,Wisconsin,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),60.43,6,0.23,14.65
+ORD-2025-0055,2025-02-22,2025-03-01,Standard Class,CUST-070,Isabel Ibrahim,Consumer,United States,Memphis,Tennessee,South,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,2820.38,3,0.25,237.08
+ORD-2025-0056,2025-02-23,2025-03-01,Standard Class,CUST-048,Grace Usman,Consumer,United States,Kansas City,Missouri,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,224.32,5,0.02,88.07
+ORD-2025-0057,2025-02-24,2025-02-26,Second Class,CUST-047,Daniel Rivera,Consumer,United States,Orlando,Florida,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,266.83,4,0.1,83.71
+ORD-2025-0058,2025-02-25,2025-02-26,First Class,CUST-128,Liam Bennett,Consumer,United States,Rockville,Maryland,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,47.96,2,0.0,15.26
+ORD-2025-0059,2025-02-25,2025-03-01,Standard Class,CUST-139,Umar Jones,Consumer,United States,Spokane,Washington,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,91.56,2,0.0,37.06
+ORD-2025-0060,2025-02-26,2025-03-03,Standard Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,FUR-09,Furniture,Bookcases,Riverside Oak Bookcase,891.18,4,0.27,-146.5
+ORD-2025-0061,2025-02-26,2025-02-26,Same Day,CUST-033,Quinn Evans,Corporate,United States,Lafayette,Louisiana,South,TEC-04,Technology,Phones,Cisco 7941 IP Phone,193.58,1,0.26,10.46
+ORD-2025-0062,2025-02-26,2025-03-03,Standard Class,CUST-099,Samuel Rivera,Home Office,United States,Ann Arbor,Michigan,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,102.55,3,0.02,33.88
+ORD-2025-0063,2025-03-03,2025-03-07,Standard Class,CUST-065,Isabel Young,Home Office,United States,Chicago,Illinois,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,565.06,3,0.28,15.7
+ORD-2025-0064,2025-03-03,2025-03-09,Standard Class,CUST-112,Liam Evans,Corporate,United States,Pittsburgh,Pennsylvania,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,946.12,4,0.3,-34.88
+ORD-2025-0065,2025-03-04,2025-03-06,Second Class,CUST-036,Kavya Turner,Home Office,United States,Springfield,Illinois,Central,FUR-08,Furniture,Tables,Bevis Conference Table,1632.38,3,0.22,-166.12
+ORD-2025-0066,2025-03-04,2025-03-08,Standard Class,CUST-056,Kavya Price,Consumer,United States,Boulder,Colorado,West,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,142.83,2,0.16,29.47
+ORD-2025-0067,2025-03-04,2025-03-08,Standard Class,CUST-152,Maya Watson,Home Office,United States,Houston,Texas,Central,FUR-09,Furniture,Bookcases,Riverside Oak Bookcase,518.84,2,0.15,0.0
+ORD-2025-0068,2025-03-05,2025-03-09,Second Class,CUST-027,Farhan Carter,Home Office,United States,Durham,North Carolina,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),45.13,5,0.31,6.98
+ORD-2025-0069,2025-03-07,2025-03-12,Standard Class,CUST-112,Liam Evans,Corporate,United States,Pittsburgh,Pennsylvania,East,FUR-09,Furniture,Bookcases,Riverside Oak Bookcase,613.45,3,0.33,-164.81
+ORD-2025-0070,2025-03-07,2025-03-10,Second Class,CUST-130,Carla Evans,Consumer,United States,Cincinnati,Ohio,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,296.48,5,0.2,67.58
+ORD-2025-0071,2025-03-08,2025-03-14,Standard Class,CUST-064,Daniel Zimmerman,Consumer,United States,Denver,Colorado,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),73.73,8,0.11,19.67
+ORD-2025-0072,2025-03-08,2025-03-14,Standard Class,CUST-089,Umar King,Consumer,United States,Savannah,Georgia,South,FUR-01,Furniture,Tables,Hon Conference Table,2933.19,5,0.31,-391.31
+ORD-2025-0073,2025-03-09,2025-03-12,Second Class,CUST-081,Brian King,Consumer,United States,Grand Rapids,Michigan,Central,FUR-08,Furniture,Tables,Bevis Conference Table,1716.1,3,0.18,-82.4
+ORD-2025-0074,2025-03-12,2025-03-16,Second Class,CUST-106,Olivia Bennett,Corporate,United States,San Diego,California,West,TEC-06,Technology,Machines,Epson WorkForce Printer,1526.0,5,0.0,299.75
+ORD-2025-0075,2025-03-14,2025-03-20,Standard Class,CUST-034,Emma Reed,Corporate,United States,Minneapolis,Minnesota,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,133.68,4,0.27,24.68
+ORD-2025-0076,2025-03-14,2025-03-16,Second Class,CUST-101,Jacob Carter,Home Office,United States,Milwaukee,Wisconsin,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),423.73,11,0.07,100.0
+ORD-2025-0077,2025-03-15,2025-03-15,Same Day,CUST-018,Rosa Owens,Consumer,United States,San Jose,California,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,784.8,3,0.0,235.44
+ORD-2025-0078,2025-03-15,2025-03-22,Standard Class,CUST-059,Emma Lopez,Corporate,United States,Montgomery,Alabama,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),156.96,10,0.04,53.41
+ORD-2025-0079,2025-03-16,2025-03-20,Second Class,CUST-036,Kavya Turner,Home Office,United States,Springfield,Illinois,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1067.76,4,0.21,86.76
+ORD-2025-0080,2025-03-16,2025-03-22,Standard Class,CUST-062,Quinn Bennett,Consumer,United States,St. Paul,Minnesota,Central,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),195.55,10,0.31,-52.97
+ORD-2025-0081,2025-03-16,2025-03-21,Standard Class,CUST-133,Farhan Campbell,Corporate,United States,Reno,Nevada,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),158.59,10,0.03,55.04
+ORD-2025-0082,2025-03-18,2025-03-22,Second Class,CUST-134,Farhan Usman,Consumer,United States,San Antonio,Texas,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,248.0,9,0.21,41.99
+ORD-2025-0083,2025-03-19,2025-03-24,Standard Class,CUST-024,Quinn Vargas,Consumer,United States,Tucson,Arizona,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,105.51,5,0.12,23.76
+ORD-2025-0084,2025-03-20,2025-03-24,Standard Class,CUST-027,Farhan Carter,Home Office,United States,Durham,North Carolina,South,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,292.99,12,0.3,18.31
+ORD-2025-0085,2025-03-21,2025-03-28,Standard Class,CUST-029,Samuel Usman,Consumer,United States,Knoxville,Tennessee,South,TEC-04,Technology,Phones,Cisco 7941 IP Phone,795.26,4,0.24,62.78
+ORD-2025-0086,2025-03-21,2025-03-26,Standard Class,CUST-060,Carla Young,Home Office,United States,Augusta,Georgia,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,200.12,3,0.1,62.78
+ORD-2025-0087,2025-03-25,2025-03-30,Standard Class,CUST-001,William Campbell,Consumer,United States,Trenton,New Jersey,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),80.15,9,0.14,19.33
+ORD-2025-0088,2025-03-27,2025-03-31,Standard Class,CUST-025,Umar Nelson,Consumer,United States,San Francisco,California,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,973.15,4,0.07,240.67
+ORD-2025-0089,2025-03-27,2025-03-29,Second Class,CUST-054,Daniel Diaz,Home Office,United States,Miami,Florida,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,810.96,3,0.2,42.51
+ORD-2025-0090,2025-03-29,2025-04-04,Standard Class,CUST-142,Carla Bennett,Corporate,United States,Tucson,Arizona,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,176.49,8,0.08,45.69
+ORD-2025-0091,2025-04-01,2025-04-05,Standard Class,CUST-087,Noah Bennett,Home Office,United States,San Antonio,Texas,Central,FUR-08,Furniture,Tables,Bevis Conference Table,481.34,1,0.31,-118.16
+ORD-2025-0092,2025-04-02,2025-04-06,Standard Class,CUST-071,Kavya Zimmerman,Home Office,United States,Pittsburgh,Pennsylvania,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,266.94,1,0.21,21.69
+ORD-2025-0093,2025-04-04,2025-04-11,Standard Class,CUST-131,Kavya Parker,Consumer,United States,Newark,New Jersey,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,801.15,5,0.3,-16.35
+ORD-2025-0094,2025-04-04,2025-04-08,Standard Class,CUST-140,Tanya Usman,Corporate,United States,Chicago,Illinois,Central,FUR-03,Furniture,Chairs,Novimex Swivel Chair,146.5,1,0.36,-17.0
+ORD-2025-0095,2025-04-05,2025-04-12,Standard Class,CUST-055,Olivia Vargas,Consumer,United States,Cleveland,Ohio,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,148.33,4,0.19,39.33
+ORD-2025-0096,2025-04-06,2025-04-11,Standard Class,CUST-055,Olivia Vargas,Consumer,United States,Cleveland,Ohio,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,266.94,1,0.21,21.69
+ORD-2025-0097,2025-04-07,2025-04-09,First Class,CUST-157,Zara Jones,Consumer,United States,Baltimore,Maryland,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,1087.27,5,0.05,269.77
+ORD-2025-0098,2025-04-08,2025-04-10,First Class,CUST-134,Farhan Usman,Consumer,United States,San Antonio,Texas,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,222.03,5,0.03,85.78
+ORD-2025-0099,2025-04-08,2025-04-15,Standard Class,CUST-146,Emma Adams,Consumer,United States,Virginia Beach,Virginia,South,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,446.03,2,0.34,-44.47
+ORD-2025-0100,2025-04-08,2025-04-13,Standard Class,CUST-148,Maya Owens,Home Office,United States,Jacksonville,Florida,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,109.7,2,0.26,18.14
+ORD-2025-0101,2025-04-10,2025-04-11,First Class,CUST-006,Noah Rivera,Corporate,United States,Detroit,Michigan,Central,FUR-03,Furniture,Chairs,Novimex Swivel Chair,759.95,4,0.17,105.95
+ORD-2025-0102,2025-04-11,2025-04-13,Second Class,CUST-061,Isabel Rivera,Corporate,United States,Tucson,Arizona,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,170.3,4,0.07,61.3
+ORD-2025-0103,2025-04-12,2025-04-18,Standard Class,CUST-011,William Young,Home Office,United States,New York,New York,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),47.61,4,0.09,17.09
+ORD-2025-0104,2025-04-12,2025-04-17,Standard Class,CUST-052,Samuel Owens,Corporate,United States,Boulder,Colorado,West,TEC-05,Technology,Copiers,Canon imageCLASS Copier,3527.68,6,0.13,453.88
+ORD-2025-0105,2025-04-14,2025-04-21,Standard Class,CUST-014,Grace Green,Corporate,United States,Savannah,Georgia,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),52.32,5,0.2,14.17
+ORD-2025-0106,2025-04-15,2025-04-19,Standard Class,CUST-031,Priya Young,Corporate,United States,San Diego,California,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,68.93,1,0.07,23.15
+ORD-2025-0107,2025-04-15,2025-04-17,First Class,CUST-100,Daniel Parker,Corporate,United States,Detroit,Michigan,Central,FUR-01,Furniture,Tables,Hon Conference Table,2856.67,4,0.16,197.07
+ORD-2025-0108,2025-04-16,2025-04-19,Second Class,CUST-144,Liam Harris,Corporate,United States,Boston,Massachusetts,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,43.16,2,0.1,10.46
+ORD-2025-0109,2025-04-17,2025-04-21,Standard Class,CUST-061,Isabel Rivera,Corporate,United States,Tucson,Arizona,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),144.4,12,0.08,52.84
+ORD-2025-0110,2025-04-19,2025-04-26,Standard Class,CUST-077,Noah Lopez,Consumer,United States,Spokane,Washington,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,71.42,2,0.22,16.92
+ORD-2025-0111,2025-04-20,2025-04-26,Standard Class,CUST-031,Priya Young,Corporate,United States,San Diego,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),65.4,5,0.0,27.25
+ORD-2025-0112,2025-04-21,2025-04-28,Standard Class,CUST-004,Jacob Ibrahim,Consumer,United States,Annapolis,Maryland,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,49.44,3,0.16,13.47
+ORD-2025-0113,2025-04-24,2025-04-29,Standard Class,CUST-106,Olivia Bennett,Corporate,United States,San Diego,California,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,287.76,12,0.0,91.56
+ORD-2025-0114,2025-04-25,2025-04-26,First Class,CUST-058,Alice Morgan,Corporate,United States,Augusta,Georgia,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,158.92,10,0.19,39.02
+ORD-2025-0115,2025-04-28,2025-04-29,First Class,CUST-039,Umar Owens,Corporate,United States,Memphis,Tennessee,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),69.9,9,0.25,9.08
+ORD-2025-0116,2025-04-28,2025-05-02,Second Class,CUST-045,Farhan Scott,Home Office,United States,Tacoma,Washington,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,413.33,2,0.21,47.09
+ORD-2025-0117,2025-04-29,2025-05-05,Standard Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,153.43,3,0.31,16.09
+ORD-2025-0118,2025-05-02,2025-05-07,Standard Class,CUST-068,Kavya Bennett,Home Office,United States,Boston,Massachusetts,East,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1135.34,4,0.16,110.74
+ORD-2025-0119,2025-05-05,2025-05-06,First Class,CUST-091,Umar Watson,Consumer,United States,Tacoma,Washington,West,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),360.35,10,0.13,66.05
+ORD-2025-0120,2025-05-06,2025-05-12,Standard Class,CUST-066,Grace Owens,Consumer,United States,Eugene,Oregon,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,831.23,3,0.18,62.78
+ORD-2025-0121,2025-05-08,2025-05-10,Second Class,CUST-097,Jacob Harris,Corporate,United States,Seattle,Washington,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1003.56,3,0.01,267.81
+ORD-2025-0122,2025-05-10,2025-05-11,First Class,CUST-115,Isabel Vargas,Home Office,United States,Buffalo,New York,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),80.11,7,0.3,7.62
+ORD-2025-0123,2025-05-11,2025-05-14,Second Class,CUST-050,Victoria Parker,Consumer,United States,Houston,Texas,Central,TEC-07,Technology,Machines,Samsung 27-inch Monitor,334.52,1,0.01,78.37
+ORD-2025-0124,2025-05-11,2025-05-15,Standard Class,CUST-088,Olivia Price,Corporate,United States,Houston,Texas,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,138.12,4,0.01,46.56
+ORD-2025-0125,2025-05-12,2025-05-17,Standard Class,CUST-133,Farhan Campbell,Corporate,United States,Reno,Nevada,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),28.45,2,0.13,7.74
+ORD-2025-0126,2025-05-14,2025-05-20,Standard Class,CUST-141,Victoria Bennett,Corporate,United States,Tucson,Arizona,West,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,474.8,3,0.12,88.94
+ORD-2025-0127,2025-05-14,2025-05-16,Second Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,172.66,9,0.2,25.51
+ORD-2025-0128,2025-05-14,2025-05-19,Standard Class,CUST-147,Maya Rivera,Consumer,United States,Grand Rapids,Michigan,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),34.53,3,0.12,11.64
+ORD-2025-0129,2025-05-17,2025-05-22,Standard Class,CUST-080,Henry King,Consumer,United States,San Jose,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),103.59,9,0.12,34.92
+ORD-2025-0130,2025-05-18,2025-05-22,Second Class,CUST-109,Farhan Mitchell,Corporate,United States,Naperville,Illinois,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,143.23,10,0.27,23.33
+ORD-2025-0131,2025-05-21,2025-05-27,Standard Class,CUST-080,Henry King,Consumer,United States,San Jose,California,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,142.83,4,0.22,33.83
+ORD-2025-0132,2025-05-22,2025-05-26,Standard Class,CUST-021,Kavya Evans,Consumer,United States,St. Louis,Missouri,Central,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,298.55,2,0.17,41.31
+ORD-2025-0133,2025-05-22,2025-05-29,Standard Class,CUST-068,Kavya Bennett,Home Office,United States,Boston,Massachusetts,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),47.09,4,0.1,16.57
+ORD-2025-0134,2025-05-23,2025-05-28,Standard Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),97.84,11,0.32,13.91
+ORD-2025-0135,2025-05-24,2025-05-28,Second Class,CUST-024,Quinn Vargas,Consumer,United States,Tucson,Arizona,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1338.08,4,0.01,357.08
+ORD-2025-0136,2025-05-24,2025-05-31,Standard Class,CUST-102,Isabel Diaz,Corporate,United States,Houston,Texas,Central,TEC-05,Technology,Copiers,Canon imageCLASS Copier,1885.48,3,0.07,348.58
+ORD-2025-0137,2025-05-24,2025-05-30,Standard Class,CUST-136,Alice Rivera,Consumer,United States,Jacksonville,Florida,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),45.0,4,0.14,14.48
+ORD-2025-0138,2025-05-25,2025-05-28,Second Class,CUST-097,Jacob Harris,Corporate,United States,Seattle,Washington,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,370.6,5,0.0,141.7
+ORD-2025-0139,2025-05-26,2025-05-26,Same Day,CUST-062,Quinn Bennett,Consumer,United States,St. Paul,Minnesota,Central,FUR-01,Furniture,Tables,Hon Conference Table,2278.54,4,0.33,-381.06
+ORD-2025-0140,2025-05-29,2025-06-01,Second Class,CUST-096,Daniel Harris,Consumer,United States,Philadelphia,Pennsylvania,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,327.87,10,0.06,98.97
+ORD-2025-0141,2025-05-31,2025-06-02,First Class,CUST-123,Olivia Carter,Consumer,United States,Phoenix,Arizona,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),114.78,9,0.22,21.58
+ORD-2025-0142,2025-06-01,2025-06-03,First Class,CUST-035,Maya Foster,Consumer,United States,Minneapolis,Minnesota,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,612.14,3,0.22,62.78
+ORD-2025-0143,2025-06-01,2025-06-03,Second Class,CUST-041,Daniel King,Consumer,United States,New York,New York,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),78.28,9,0.16,17.46
+ORD-2025-0144,2025-06-01,2025-06-07,Standard Class,CUST-070,Isabel Ibrahim,Consumer,United States,Memphis,Tennessee,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),19.36,2,0.26,4.1
+ORD-2025-0145,2025-06-01,2025-06-03,First Class,CUST-141,Victoria Bennett,Corporate,United States,Tucson,Arizona,West,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),368.64,10,0.11,74.34
+ORD-2025-0146,2025-06-02,2025-06-08,Standard Class,CUST-049,Carla Foster,Corporate,United States,Tampa,Florida,South,TEC-04,Technology,Phones,Cisco 7941 IP Phone,413.33,2,0.21,47.09
+ORD-2025-0147,2025-06-05,2025-06-09,Second Class,CUST-009,Priya Reed,Home Office,United States,Jacksonville,Florida,South,TEC-06,Technology,Machines,Epson WorkForce Printer,262.47,1,0.14,17.22
+ORD-2025-0148,2025-06-06,2025-06-09,Second Class,CUST-007,Maya Nelson,Consumer,United States,Springfield,Illinois,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),90.09,10,0.13,22.51
+ORD-2025-0149,2025-06-06,2025-06-10,Standard Class,CUST-046,Umar Baker,Corporate,United States,Miami,Florida,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1905.76,6,0.06,368.86
+ORD-2025-0150,2025-06-06,2025-06-12,Standard Class,CUST-072,Carla Carter,Home Office,United States,Los Angeles,California,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,240.67,1,0.08,57.55
+ORD-2025-0151,2025-06-07,2025-06-13,Standard Class,CUST-058,Alice Morgan,Corporate,United States,Augusta,Georgia,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),61.3,8,0.26,7.24
+ORD-2025-0152,2025-06-08,2025-06-10,First Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1638.82,5,0.03,358.07
+ORD-2025-0153,2025-06-08,2025-06-11,Second Class,CUST-138,Alice Vargas,Consumer,United States,Richmond,Virginia,South,TEC-06,Technology,Machines,Epson WorkForce Printer,451.7,2,0.26,-38.8
+ORD-2025-0154,2025-06-10,2025-06-11,First Class,CUST-109,Farhan Mitchell,Corporate,United States,Naperville,Illinois,Central,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,393.87,3,0.27,8.01
+ORD-2025-0155,2025-06-12,2025-06-18,Standard Class,CUST-036,Kavya Turner,Home Office,United States,Springfield,Illinois,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,66.9,3,0.07,17.85
+ORD-2025-0156,2025-06-12,2025-06-14,First Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),46.56,4,0.11,16.04
+ORD-2025-0157,2025-06-13,2025-06-13,Same Day,CUST-018,Rosa Owens,Consumer,United States,San Jose,California,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,139.35,2,0.06,47.79
+ORD-2025-0158,2025-06-13,2025-06-18,Standard Class,CUST-108,Tanya Carter,Consumer,United States,Portland,Oregon,West,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),342.96,9,0.08,78.09
+ORD-2025-0159,2025-06-13,2025-06-15,Second Class,CUST-155,Umar Reed,Home Office,United States,Las Vegas,Nevada,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,139.35,2,0.06,47.79
+ORD-2025-0160,2025-06-14,2025-06-20,Standard Class,CUST-063,Zara Nelson,Consumer,United States,Columbus,Ohio,East,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),387.28,11,0.15,63.55
+ORD-2025-0161,2025-06-15,2025-06-19,Standard Class,CUST-078,Zara Diaz,Home Office,United States,Portland,Oregon,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),36.86,4,0.11,9.83
+ORD-2025-0162,2025-06-16,2025-06-17,First Class,CUST-126,Zara Bennett,Consumer,United States,Savannah,Georgia,South,TEC-06,Technology,Machines,Epson WorkForce Printer,976.64,4,0.2,-4.36
+ORD-2025-0163,2025-06-18,2025-06-20,Second Class,CUST-010,Tanya Jones,Home Office,United States,Boulder,Colorado,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,142.83,4,0.22,33.83
+ORD-2025-0164,2025-06-18,2025-06-25,Standard Class,CUST-055,Olivia Vargas,Consumer,United States,Cleveland,Ohio,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,67.49,4,0.14,19.53
+ORD-2025-0165,2025-06-18,2025-06-22,Standard Class,CUST-124,Rosa Nelson,Corporate,United States,Dallas,Texas,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),131.45,12,0.33,7.19
+ORD-2025-0166,2025-06-19,2025-06-25,Standard Class,CUST-023,Maya Parker,Consumer,United States,Buffalo,New York,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,196.85,1,0.14,33.35
+ORD-2025-0167,2025-06-19,2025-06-22,Second Class,CUST-122,Liam Foster,Home Office,United States,San Francisco,California,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,413.33,2,0.21,47.09
+ORD-2025-0168,2025-06-20,2025-06-26,Standard Class,CUST-140,Tanya Usman,Corporate,United States,Chicago,Illinois,Central,FUR-07,Furniture,Tables,Global 36-inch Round Table,1156.27,3,0.32,-331.58
+ORD-2025-0169,2025-06-21,2025-06-27,Standard Class,CUST-109,Farhan Mitchell,Corporate,United States,Naperville,Illinois,Central,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,523.36,3,0.03,137.5
+ORD-2025-0170,2025-06-22,2025-06-24,Second Class,CUST-093,Samuel Parker,Consumer,United States,Denver,Colorado,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,84.24,2,0.08,29.74
+ORD-2025-0171,2025-06-23,2025-06-24,First Class,CUST-018,Rosa Owens,Consumer,United States,San Jose,California,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),58.21,4,0.11,16.79
+ORD-2025-0172,2025-06-26,2025-06-30,Standard Class,CUST-141,Victoria Bennett,Corporate,United States,Tucson,Arizona,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,740.0,3,0.27,4.25
+ORD-2025-0173,2025-06-27,2025-07-02,Standard Class,CUST-019,Samuel Diaz,Corporate,United States,Memphis,Tennessee,South,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,1547.36,6,0.09,272.06
+ORD-2025-0174,2025-06-28,2025-07-05,Standard Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,206.6,3,0.19,36.56
+ORD-2025-0175,2025-06-28,2025-07-04,Standard Class,CUST-138,Alice Vargas,Consumer,United States,Richmond,Virginia,South,TEC-06,Technology,Machines,Epson WorkForce Printer,1110.93,4,0.09,129.93
+ORD-2025-0176,2025-06-30,2025-07-05,Standard Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,219.4,4,0.26,36.28
+ORD-2025-0177,2025-07-01,2025-07-05,Second Class,CUST-010,Tanya Jones,Home Office,United States,Boulder,Colorado,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,868.51,4,0.17,136.03
+ORD-2025-0178,2025-07-02,2025-07-09,Standard Class,CUST-146,Emma Adams,Consumer,United States,Virginia Beach,Virginia,South,TEC-06,Technology,Machines,Epson WorkForce Printer,228.9,1,0.25,-16.35
+ORD-2025-0179,2025-07-04,2025-07-11,Standard Class,CUST-130,Carla Evans,Consumer,United States,Cincinnati,Ohio,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,50.62,3,0.14,14.65
+ORD-2025-0180,2025-07-05,2025-07-10,Standard Class,CUST-008,Rosa Zimmerman,Consumer,United States,Seattle,Washington,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,364.15,12,0.13,89.47
+ORD-2025-0181,2025-07-05,2025-07-07,Second Class,CUST-125,Tanya Foster,Corporate,United States,Savannah,Georgia,South,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,481.78,2,0.15,56.68
+ORD-2025-0182,2025-07-06,2025-07-08,Second Class,CUST-022,Jacob Usman,Consumer,United States,New York,New York,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),113.91,11,0.0,39.57
+ORD-2025-0183,2025-07-06,2025-07-08,First Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,68.93,1,0.07,23.15
+ORD-2025-0184,2025-07-07,2025-07-09,Second Class,CUST-026,Tanya Price,Consumer,United States,Newark,New Jersey,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),166.77,12,0.15,42.51
+ORD-2025-0185,2025-07-08,2025-07-12,Standard Class,CUST-011,William Young,Home Office,United States,New York,New York,East,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,688.66,3,0.19,51.01
+ORD-2025-0186,2025-07-09,2025-07-10,First Class,CUST-043,Olivia Campbell,Corporate,United States,Rochester,New York,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),27.8,2,0.15,7.09
+ORD-2025-0187,2025-07-09,2025-07-16,Standard Class,CUST-087,Noah Bennett,Home Office,United States,San Antonio,Texas,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,800.82,3,0.21,65.07
+ORD-2025-0188,2025-07-09,2025-07-11,First Class,CUST-108,Tanya Carter,Consumer,United States,Portland,Oregon,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),104.64,8,0.0,43.6
+ORD-2025-0189,2025-07-10,2025-07-10,Same Day,CUST-065,Isabel Young,Home Office,United States,Chicago,Illinois,Central,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,128.53,8,0.33,-2.27
+ORD-2025-0190,2025-07-11,2025-07-15,Second Class,CUST-108,Tanya Carter,Consumer,United States,Portland,Oregon,West,FUR-03,Furniture,Chairs,Novimex Swivel Chair,228.9,1,0.0,65.4
+ORD-2025-0191,2025-07-12,2025-07-17,Standard Class,CUST-159,Tanya Bennett,Corporate,United States,Richmond,Virginia,South,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,129.49,6,0.1,31.39
+ORD-2025-0192,2025-07-13,2025-07-15,First Class,CUST-015,Henry Jones,Consumer,United States,Pittsburgh,Pennsylvania,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,183.12,4,0.0,74.12
+ORD-2025-0193,2025-07-13,2025-07-15,First Class,CUST-105,Umar Diaz,Consumer,United States,Columbus,Ohio,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,37.67,2,0.04,13.69
+ORD-2025-0194,2025-07-16,2025-07-21,Standard Class,CUST-053,Henry Sullivan,Consumer,United States,San Jose,California,West,OFF-08,Office Supplies,Envelopes,Quality Park Clasp Envelopes (100-Pack),152.75,7,0.23,-21.21
+ORD-2025-0195,2025-07-16,2025-07-18,Second Class,CUST-101,Jacob Carter,Home Office,United States,Milwaukee,Wisconsin,Central,TEC-06,Technology,Machines,Epson WorkForce Printer,769.1,3,0.16,33.35
+ORD-2025-0196,2025-07-18,2025-07-22,Standard Class,CUST-034,Emma Reed,Corporate,United States,Minneapolis,Minnesota,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),117.12,13,0.13,29.27
+ORD-2025-0197,2025-07-18,2025-07-23,Standard Class,CUST-154,Farhan King,Consumer,United States,Baltimore,Maryland,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,275.46,4,0.19,48.74
+ORD-2025-0198,2025-07-20,2025-07-22,First Class,CUST-066,Grace Owens,Consumer,United States,Eugene,Oregon,West,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,480.2,3,0.11,94.34
+ORD-2025-0199,2025-07-20,2025-07-26,Standard Class,CUST-116,Carla Zimmerman,Consumer,United States,Cleveland,Ohio,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,238.06,1,0.09,54.94
+ORD-2025-0200,2025-07-20,2025-07-20,Same Day,CUST-155,Umar Reed,Home Office,United States,Las Vegas,Nevada,West,FUR-01,Furniture,Tables,Hon Conference Table,705.67,1,0.17,40.77
+ORD-2025-0201,2025-07-22,2025-07-24,First Class,CUST-042,Kavya Young,Corporate,United States,Rochester,New York,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,168.34,2,0.01,54.98
+ORD-2025-0202,2025-07-23,2025-07-28,Standard Class,CUST-041,Daniel King,Consumer,United States,New York,New York,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,192.28,5,0.16,56.03
+ORD-2025-0203,2025-07-23,2025-07-27,Second Class,CUST-106,Olivia Bennett,Corporate,United States,San Diego,California,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),79.73,10,0.23,12.15
+ORD-2025-0204,2025-07-24,2025-07-28,Standard Class,CUST-060,Carla Young,Home Office,United States,Augusta,Georgia,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,78.48,5,0.2,18.53
+ORD-2025-0205,2025-07-26,2025-07-31,Standard Class,CUST-074,Zara Reed,Corporate,United States,Orlando,Florida,South,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),59.64,6,0.04,19.09
+ORD-2025-0206,2025-07-26,2025-07-29,Second Class,CUST-152,Maya Watson,Home Office,United States,Houston,Texas,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,36.89,2,0.06,12.91
+ORD-2025-0207,2025-07-27,2025-07-28,First Class,CUST-040,Kavya Campbell,Home Office,United States,Savannah,Georgia,South,FUR-01,Furniture,Tables,Hon Conference Table,2584.61,4,0.24,-74.99
+ORD-2025-0208,2025-07-28,2025-08-01,Standard Class,CUST-069,Tanya Baker,Corporate,United States,Tampa,Florida,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),120.99,10,0.26,17.44
+ORD-2025-0209,2025-07-29,2025-07-31,First Class,CUST-138,Alice Vargas,Consumer,United States,Richmond,Virginia,South,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,124.1,1,0.31,-4.52
+ORD-2025-0210,2025-07-31,2025-08-06,Standard Class,CUST-102,Isabel Diaz,Corporate,United States,Houston,Texas,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,465.65,2,0.11,99.41
+ORD-2025-0211,2025-07-31,2025-07-31,Same Day,CUST-110,Olivia Sullivan,Consumer,United States,Philadelphia,Pennsylvania,East,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,2156.02,2,0.14,433.82
+ORD-2025-0212,2025-07-31,2025-08-05,Standard Class,CUST-122,Liam Foster,Home Office,United States,San Francisco,California,West,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,156.44,2,0.08,43.08
+ORD-2025-0213,2025-08-01,2025-08-06,Standard Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,2755.52,10,0.21,-383.68
+ORD-2025-0214,2025-08-03,2025-08-06,Second Class,CUST-003,Brian Baker,Consumer,United States,Los Angeles,California,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,134.59,7,0.02,50.66
+ORD-2025-0215,2025-08-04,2025-08-08,Second Class,CUST-099,Samuel Rivera,Home Office,United States,Ann Arbor,Michigan,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,756.68,3,0.11,119.03
+ORD-2025-0216,2025-08-05,2025-08-12,Standard Class,CUST-085,William Turner,Consumer,United States,Cincinnati,Ohio,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,517.97,2,0.01,151.73
+ORD-2025-0217,2025-08-05,2025-08-09,Second Class,CUST-136,Alice Rivera,Consumer,United States,Jacksonville,Florida,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),106.28,10,0.35,2.73
+ORD-2025-0218,2025-08-07,2025-08-09,Second Class,CUST-119,Zara Carter,Consumer,United States,Birmingham,Alabama,South,TEC-04,Technology,Phones,Cisco 7941 IP Phone,235.44,1,0.1,52.32
+ORD-2025-0219,2025-08-09,2025-08-13,Second Class,CUST-051,William Diaz,Corporate,United States,Tampa,Florida,South,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,69.06,3,0.04,20.01
+ORD-2025-0220,2025-08-12,2025-08-12,Same Day,CUST-025,Umar Nelson,Consumer,United States,San Francisco,California,West,FUR-09,Furniture,Bookcases,Riverside Oak Bookcase,988.85,4,0.19,-48.83
+ORD-2025-0221,2025-08-13,2025-08-14,First Class,CUST-051,William Diaz,Corporate,United States,Tampa,Florida,South,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,251.79,2,0.3,-5.45
+ORD-2025-0222,2025-08-14,2025-08-21,Standard Class,CUST-003,Brian Baker,Consumer,United States,Los Angeles,California,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),145.68,9,0.01,52.48
+ORD-2025-0223,2025-08-14,2025-08-21,Standard Class,CUST-124,Rosa Nelson,Corporate,United States,Dallas,Texas,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,940.89,4,0.17,90.69
+ORD-2025-0224,2025-08-14,2025-08-20,Standard Class,CUST-145,Alice Reed,Consumer,United States,Rochester,New York,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),69.85,6,0.11,24.07
+ORD-2025-0225,2025-08-15,2025-08-21,Standard Class,CUST-066,Grace Owens,Consumer,United States,Eugene,Oregon,West,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,2295.1,7,0.06,97.66
+ORD-2025-0226,2025-08-17,2025-08-19,First Class,CUST-048,Grace Usman,Consumer,United States,Kansas City,Missouri,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,98.88,7,0.28,14.95
+ORD-2025-0227,2025-08-17,2025-08-24,Standard Class,CUST-111,William Adams,Corporate,United States,Phoenix,Arizona,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,81.49,2,0.11,26.99
+ORD-2025-0228,2025-08-17,2025-08-24,Standard Class,CUST-151,Quinn Reed,Corporate,United States,San Diego,California,West,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),165.68,4,0.0,47.96
+ORD-2025-0229,2025-08-19,2025-08-22,Second Class,CUST-046,Umar Baker,Corporate,United States,Miami,Florida,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,164.55,3,0.26,27.21
+ORD-2025-0230,2025-08-19,2025-08-23,Standard Class,CUST-066,Grace Owens,Consumer,United States,Eugene,Oregon,West,FUR-03,Furniture,Chairs,Novimex Swivel Chair,824.04,5,0.28,6.54
+ORD-2025-0231,2025-08-20,2025-08-26,Standard Class,CUST-119,Zara Carter,Consumer,United States,Birmingham,Alabama,South,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,329.96,11,0.14,78.17
+ORD-2025-0232,2025-08-21,2025-08-28,Standard Class,CUST-100,Daniel Parker,Corporate,United States,Detroit,Michigan,Central,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,53.37,1,0.28,7.59
+ORD-2025-0233,2025-08-21,2025-08-24,Second Class,CUST-107,Farhan Watson,Corporate,United States,Raleigh,North Carolina,South,FUR-08,Furniture,Tables,Bevis Conference Table,1485.89,3,0.29,-312.61
+ORD-2025-0234,2025-08-23,2025-08-29,Standard Class,CUST-096,Daniel Harris,Consumer,United States,Philadelphia,Pennsylvania,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),64.51,7,0.11,17.2
+ORD-2025-0235,2025-08-23,2025-08-27,Second Class,CUST-106,Olivia Bennett,Corporate,United States,San Diego,California,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,293.97,1,0.13,48.72
+ORD-2025-0236,2025-08-26,2025-09-01,Standard Class,CUST-138,Alice Vargas,Consumer,United States,Richmond,Virginia,South,TEC-04,Technology,Phones,Cisco 7941 IP Phone,219.74,1,0.16,36.62
+ORD-2025-0237,2025-08-28,2025-08-30,First Class,CUST-090,Olivia Owens,Consumer,United States,San Diego,California,West,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),81.75,5,0.0,29.97
+ORD-2025-0238,2025-08-29,2025-09-03,Standard Class,CUST-088,Olivia Price,Corporate,United States,Houston,Texas,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),359.94,11,0.21,36.21
+ORD-2025-0239,2025-08-29,2025-09-03,Standard Class,CUST-160,Henry Baker,Home Office,United States,Cincinnati,Ohio,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,137.34,3,0.0,55.59
+ORD-2025-0240,2025-08-31,2025-09-06,Standard Class,CUST-046,Umar Baker,Corporate,United States,Miami,Florida,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),34.83,3,0.29,3.76
+ORD-2025-0241,2025-08-31,2025-09-02,Second Class,CUST-053,Henry Sullivan,Consumer,United States,San Jose,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),72.99,6,0.07,27.21
+ORD-2025-0242,2025-09-01,2025-09-05,Second Class,CUST-041,Daniel King,Consumer,United States,New York,New York,East,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,272.06,5,0.36,-11.34
+ORD-2025-0243,2025-09-01,2025-09-06,Standard Class,CUST-069,Tanya Baker,Corporate,United States,Tampa,Florida,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,851.51,3,0.16,83.06
+ORD-2025-0244,2025-09-01,2025-09-01,Same Day,CUST-142,Carla Bennett,Corporate,United States,Tucson,Arizona,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,1287.07,6,0.18,188.35
+ORD-2025-0245,2025-09-02,2025-09-06,Standard Class,CUST-027,Farhan Carter,Home Office,United States,Durham,North Carolina,South,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,200.12,3,0.1,62.78
+ORD-2025-0246,2025-09-03,2025-09-06,Second Class,CUST-066,Grace Owens,Consumer,United States,Eugene,Oregon,West,TEC-06,Technology,Machines,Epson WorkForce Printer,796.57,3,0.13,60.82
+ORD-2025-0247,2025-09-03,2025-09-03,Same Day,CUST-151,Quinn Reed,Corporate,United States,San Diego,California,West,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,2055.74,2,0.18,333.54
+ORD-2025-0248,2025-09-04,2025-09-10,Standard Class,CUST-133,Farhan Campbell,Corporate,United States,Reno,Nevada,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),144.4,12,0.08,52.84
+ORD-2025-0249,2025-09-06,2025-09-13,Standard Class,CUST-026,Tanya Price,Consumer,United States,Newark,New Jersey,East,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,1395.2,5,0.2,-174.4
+ORD-2025-0250,2025-09-06,2025-09-10,Standard Class,CUST-155,Umar Reed,Home Office,United States,Las Vegas,Nevada,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,303.11,11,0.21,51.32
+ORD-2025-0251,2025-09-07,2025-09-11,Standard Class,CUST-095,Carla Green,Consumer,United States,San Jose,California,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,231.25,4,0.22,48.13
+ORD-2025-0252,2025-09-08,2025-09-11,Second Class,CUST-096,Daniel Harris,Consumer,United States,Philadelphia,Pennsylvania,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),52.19,6,0.16,11.64
+ORD-2025-0253,2025-09-11,2025-09-17,Standard Class,CUST-037,Emma Jones,Consumer,United States,Durham,North Carolina,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,29.43,2,0.25,5.45
+ORD-2025-0254,2025-09-14,2025-09-16,Second Class,CUST-081,Brian King,Consumer,United States,Grand Rapids,Michigan,Central,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,1213.82,4,0.13,-41.86
+ORD-2025-0255,2025-09-17,2025-09-21,Second Class,CUST-058,Alice Morgan,Corporate,United States,Augusta,Georgia,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,68.67,2,0.25,14.17
+ORD-2025-0256,2025-09-19,2025-09-26,Standard Class,CUST-049,Carla Foster,Corporate,United States,Tampa,Florida,South,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,178.54,3,0.3,8.5
+ORD-2025-0257,2025-09-19,2025-09-23,Standard Class,CUST-088,Olivia Price,Corporate,United States,Houston,Texas,Central,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,620.86,2,0.11,-6.98
+ORD-2025-0258,2025-09-21,2025-09-27,Standard Class,CUST-004,Jacob Ibrahim,Consumer,United States,Annapolis,Maryland,East,TEC-06,Technology,Machines,Epson WorkForce Printer,247.21,1,0.19,1.96
+ORD-2025-0259,2025-09-21,2025-09-26,Standard Class,CUST-066,Grace Owens,Consumer,United States,Eugene,Oregon,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,287.59,4,0.03,104.47
+ORD-2025-0260,2025-09-22,2025-09-27,Standard Class,CUST-088,Olivia Price,Corporate,United States,Houston,Texas,Central,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),38.85,3,0.01,15.96
+ORD-2025-0261,2025-09-23,2025-09-25,First Class,CUST-106,Olivia Bennett,Corporate,United States,San Diego,California,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,232.82,1,0.11,49.7
+ORD-2025-0262,2025-09-23,2025-09-28,Standard Class,CUST-116,Carla Zimmerman,Consumer,United States,Cleveland,Ohio,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,34.92,2,0.11,10.94
+ORD-2025-0263,2025-09-24,2025-09-27,Second Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,TEC-06,Technology,Machines,Epson WorkForce Printer,1086.51,4,0.11,105.51
+ORD-2025-0264,2025-09-24,2025-09-26,First Class,CUST-039,Umar Owens,Corporate,United States,Memphis,Tennessee,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,44.15,3,0.25,8.18
+ORD-2025-0265,2025-09-26,2025-09-30,Second Class,CUST-051,William Diaz,Corporate,United States,Tampa,Florida,South,FUR-03,Furniture,Chairs,Novimex Swivel Chair,393.71,2,0.14,66.71
+ORD-2025-0266,2025-09-27,2025-10-03,Standard Class,CUST-150,Henry Ibrahim,Corporate,United States,San Antonio,Texas,Central,FUR-01,Furniture,Tables,Hon Conference Table,824.69,1,0.03,159.79
+ORD-2025-0267,2025-09-28,2025-09-30,First Class,CUST-101,Jacob Carter,Home Office,United States,Milwaukee,Wisconsin,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),16.98,2,0.18,3.46
+ORD-2025-0268,2025-10-01,2025-10-05,Standard Class,CUST-042,Kavya Young,Corporate,United States,Rochester,New York,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,214.25,13,0.16,58.38
+ORD-2025-0269,2025-10-01,2025-10-07,Standard Class,CUST-115,Isabel Vargas,Home Office,United States,Buffalo,New York,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,219.4,4,0.26,36.28
+ORD-2025-0270,2025-10-05,2025-10-08,Second Class,CUST-107,Farhan Watson,Corporate,United States,Raleigh,North Carolina,South,FUR-07,Furniture,Tables,Global 36-inch Round Table,895.54,2,0.21,-96.36
+ORD-2025-0271,2025-10-05,2025-10-09,Second Class,CUST-144,Liam Harris,Corporate,United States,Boston,Massachusetts,East,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1605.03,5,0.05,378.78
+ORD-2025-0272,2025-10-07,2025-10-14,Standard Class,CUST-074,Zara Reed,Corporate,United States,Orlando,Florida,South,TEC-04,Technology,Phones,Cisco 7941 IP Phone,795.26,4,0.24,62.78
+ORD-2025-0273,2025-10-07,2025-10-12,Standard Class,CUST-083,Quinn Zimmerman,Consumer,United States,San Antonio,Texas,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,239.28,7,0.02,79.05
+ORD-2025-0274,2025-10-07,2025-10-11,Standard Class,CUST-160,Henry Baker,Home Office,United States,Cincinnati,Ohio,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,209.28,1,0.2,26.16
+ORD-2025-0275,2025-10-08,2025-10-15,Standard Class,CUST-044,Noah Parker,Corporate,United States,San Francisco,California,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,1503.66,5,0.11,277.41
+ORD-2025-0276,2025-10-08,2025-10-15,Standard Class,CUST-133,Farhan Campbell,Corporate,United States,Reno,Nevada,West,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,5891.45,5,0.06,1585.95
+ORD-2025-0277,2025-10-09,2025-10-14,Standard Class,CUST-153,Brian Young,Consumer,United States,Dallas,Texas,Central,FUR-08,Furniture,Tables,Bevis Conference Table,948.74,2,0.32,-250.26
+ORD-2025-0278,2025-10-10,2025-10-16,Standard Class,CUST-006,Noah Rivera,Corporate,United States,Detroit,Michigan,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),181.42,6,0.27,4.84
+ORD-2025-0279,2025-10-11,2025-10-15,Standard Class,CUST-003,Brian Baker,Consumer,United States,Los Angeles,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),130.28,12,0.17,38.72
+ORD-2025-0280,2025-10-13,2025-10-16,Second Class,CUST-018,Rosa Owens,Consumer,United States,San Jose,California,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,137.34,3,0.0,55.59
+ORD-2025-0281,2025-10-14,2025-10-19,Standard Class,CUST-037,Emma Jones,Consumer,United States,Durham,North Carolina,South,TEC-07,Technology,Machines,Samsung 27-inch Monitor,581.19,2,0.14,68.89
+ORD-2025-0282,2025-10-14,2025-10-15,First Class,CUST-111,William Adams,Corporate,United States,Phoenix,Arizona,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,174.4,5,0.0,59.95
+ORD-2025-0283,2025-10-15,2025-10-15,Same Day,CUST-002,Samuel Price,Consumer,United States,Buffalo,New York,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,487.56,3,0.29,-2.94
+ORD-2025-0284,2025-10-16,2025-10-23,Standard Class,CUST-057,Samuel Adams,Corporate,United States,Los Angeles,California,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),34.38,4,0.17,7.35
+ORD-2025-0285,2025-10-16,2025-10-20,Standard Class,CUST-060,Carla Young,Home Office,United States,Augusta,Georgia,South,FUR-03,Furniture,Chairs,Novimex Swivel Chair,171.68,1,0.25,8.18
+ORD-2025-0286,2025-10-16,2025-10-21,Standard Class,CUST-099,Samuel Rivera,Home Office,United States,Ann Arbor,Michigan,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,68.28,4,0.13,20.32
+ORD-2025-0287,2025-10-16,2025-10-23,Standard Class,CUST-114,Brian Nelson,Consumer,United States,Seattle,Washington,West,FUR-09,Furniture,Bookcases,Riverside Oak Bookcase,833.2,3,0.09,54.94
+ORD-2025-0288,2025-10-17,2025-10-19,Second Class,CUST-067,Grace King,Corporate,United States,Raleigh,North Carolina,South,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,144.36,7,0.14,29.91
+ORD-2025-0289,2025-10-20,2025-10-24,Standard Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,123.82,5,0.29,9.37
+ORD-2025-0290,2025-10-21,2025-10-23,First Class,CUST-045,Farhan Scott,Home Office,United States,Tacoma,Washington,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,195.42,12,0.17,51.54
+ORD-2025-0291,2025-10-21,2025-10-28,Standard Class,CUST-049,Carla Foster,Corporate,United States,Tampa,Florida,South,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,683.43,4,0.05,168.95
+ORD-2025-0292,2025-10-25,2025-10-25,Same Day,CUST-102,Isabel Diaz,Corporate,United States,Houston,Texas,Central,FUR-01,Furniture,Tables,Hon Conference Table,2516.59,4,0.26,-143.01
+ORD-2025-0293,2025-10-26,2025-10-28,Second Class,CUST-053,Henry Sullivan,Consumer,United States,San Jose,California,West,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,42.68,2,0.11,9.98
+ORD-2025-0294,2025-10-26,2025-11-01,Standard Class,CUST-139,Umar Jones,Consumer,United States,Spokane,Washington,West,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,302.15,2,0.16,44.91
+ORD-2025-0295,2025-10-28,2025-11-03,Standard Class,CUST-034,Emma Reed,Corporate,United States,Minneapolis,Minnesota,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,233.09,12,0.01,89.21
+ORD-2025-0296,2025-10-29,2025-11-05,Standard Class,CUST-074,Zara Reed,Corporate,United States,Orlando,Florida,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,175.8,4,0.04,66.8
+ORD-2025-0297,2025-10-31,2025-10-31,Same Day,CUST-134,Farhan Usman,Consumer,United States,San Antonio,Texas,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,168.47,4,0.08,59.47
+ORD-2025-0298,2025-11-01,2025-11-02,First Class,CUST-005,Rosa Harris,Consumer,United States,Cambridge,Massachusetts,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,91.56,2,0.0,37.06
+ORD-2025-0299,2025-11-01,2025-11-06,Standard Class,CUST-111,William Adams,Corporate,United States,Phoenix,Arizona,West,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,252.71,6,0.08,89.21
+ORD-2025-0300,2025-11-02,2025-11-06,Second Class,CUST-076,Kavya Owens,Corporate,United States,Pittsburgh,Pennsylvania,East,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,91.56,2,0.0,37.06
+ORD-2025-0301,2025-11-03,2025-11-07,Standard Class,CUST-078,Zara Diaz,Home Office,United States,Portland,Oregon,West,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,136.38,2,0.08,44.82
+ORD-2025-0302,2025-11-03,2025-11-08,Standard Class,CUST-117,Liam Sullivan,Consumer,United States,Austin,Texas,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),18.02,2,0.13,4.5
+ORD-2025-0303,2025-11-04,2025-11-07,Second Class,CUST-003,Brian Baker,Consumer,United States,Los Angeles,California,West,TEC-04,Technology,Phones,Cisco 7941 IP Phone,217.13,1,0.17,34.01
+ORD-2025-0304,2025-11-04,2025-11-04,Same Day,CUST-129,Priya Green,Consumer,United States,Cambridge,Massachusetts,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),25.11,2,0.04,9.85
+ORD-2025-0305,2025-11-04,2025-11-06,First Class,CUST-138,Alice Vargas,Consumer,United States,Richmond,Virginia,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),62.78,5,0.04,24.63
+ORD-2025-0306,2025-11-06,2025-11-11,Standard Class,CUST-064,Daniel Zimmerman,Consumer,United States,Denver,Colorado,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),95.27,10,0.08,27.69
+ORD-2025-0307,2025-11-07,2025-11-14,Standard Class,CUST-086,Kavya Vargas,Consumer,United States,San Antonio,Texas,Central,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),28.78,2,0.12,8.07
+ORD-2025-0308,2025-11-07,2025-11-09,Second Class,CUST-158,Farhan Owens,Consumer,United States,Dallas,Texas,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),70.31,7,0.03,23.0
+ORD-2025-0309,2025-11-08,2025-11-12,Standard Class,CUST-043,Olivia Campbell,Corporate,United States,Rochester,New York,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,186.0,12,0.21,42.12
+ORD-2025-0310,2025-11-08,2025-11-08,Same Day,CUST-048,Grace Usman,Consumer,United States,Kansas City,Missouri,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,567.67,2,0.16,77.17
+ORD-2025-0311,2025-11-08,2025-11-08,Same Day,CUST-063,Zara Nelson,Consumer,United States,Columbus,Ohio,East,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,690.62,4,0.04,176.14
+ORD-2025-0312,2025-11-09,2025-11-13,Second Class,CUST-029,Samuel Usman,Consumer,United States,Knoxville,Tennessee,South,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,2857.98,3,0.24,274.68
+ORD-2025-0313,2025-11-10,2025-11-17,Standard Class,CUST-057,Samuel Adams,Corporate,United States,Los Angeles,California,West,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),117.72,9,0.0,49.05
+ORD-2025-0314,2025-11-10,2025-11-12,Second Class,CUST-058,Alice Morgan,Corporate,United States,Augusta,Georgia,South,TEC-06,Technology,Machines,Epson WorkForce Printer,494.42,2,0.19,3.92
+ORD-2025-0315,2025-11-10,2025-11-16,Standard Class,CUST-063,Zara Nelson,Consumer,United States,Columbus,Ohio,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,1144.5,5,0.0,327.0
+ORD-2025-0316,2025-11-10,2025-11-15,Standard Class,CUST-110,Olivia Sullivan,Consumer,United States,Philadelphia,Pennsylvania,East,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,793.52,4,0.3,-56.68
+ORD-2025-0317,2025-11-11,2025-11-18,Standard Class,CUST-103,Olivia Morgan,Home Office,United States,Naperville,Illinois,Central,FUR-08,Furniture,Tables,Bevis Conference Table,1227.78,2,0.12,28.78
+ORD-2025-0318,2025-11-13,2025-11-14,First Class,CUST-010,Tanya Jones,Home Office,United States,Boulder,Colorado,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,383.68,11,0.0,131.89
+ORD-2025-0319,2025-11-14,2025-11-18,Standard Class,CUST-049,Carla Foster,Corporate,United States,Tampa,Florida,South,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),71.42,6,0.09,25.64
+ORD-2025-0320,2025-11-14,2025-11-18,Standard Class,CUST-078,Zara Diaz,Home Office,United States,Portland,Oregon,West,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,878.98,3,0.16,-62.78
+ORD-2025-0321,2025-11-15,2025-11-19,Second Class,CUST-042,Kavya Young,Corporate,United States,Rochester,New York,East,FUR-07,Furniture,Tables,Global 36-inch Round Table,1677.73,4,0.26,-306.07
+ORD-2025-0322,2025-11-16,2025-11-18,Second Class,CUST-086,Kavya Vargas,Consumer,United States,San Antonio,Texas,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),284.14,7,0.02,78.13
+ORD-2025-0323,2025-11-16,2025-11-22,Standard Class,CUST-147,Maya Rivera,Consumer,United States,Grand Rapids,Michigan,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),59.64,8,0.28,5.58
+ORD-2025-0324,2025-11-17,2025-11-17,Same Day,CUST-020,Noah Baker,Consumer,United States,St. Louis,Missouri,Central,TEC-05,Technology,Copiers,Canon imageCLASS Copier,2939.73,5,0.13,378.23
+ORD-2025-0325,2025-11-17,2025-11-24,Standard Class,CUST-152,Maya Watson,Home Office,United States,Houston,Texas,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,304.5,9,0.03,98.49
+ORD-2025-0326,2025-11-20,2025-11-27,Standard Class,CUST-007,Maya Nelson,Consumer,United States,Springfield,Illinois,Central,TEC-05,Technology,Copiers,Canon imageCLASS Copier,1189.41,2,0.12,164.81
+ORD-2025-0327,2025-11-20,2025-11-24,Standard Class,CUST-051,William Diaz,Corporate,United States,Tampa,Florida,South,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,148.33,4,0.19,39.33
+ORD-2025-0328,2025-11-20,2025-11-25,Standard Class,CUST-075,William King,Consumer,United States,Rochester,New York,East,TEC-04,Technology,Phones,Cisco 7941 IP Phone,1229.52,5,0.06,313.92
+ORD-2025-0329,2025-11-21,2025-11-23,Second Class,CUST-115,Isabel Vargas,Home Office,United States,Buffalo,New York,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,281.66,4,0.05,98.54
+ORD-2025-0330,2025-11-22,2025-11-29,Standard Class,CUST-042,Kavya Young,Corporate,United States,Rochester,New York,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),58.4,6,0.06,17.85
+ORD-2025-0331,2025-11-22,2025-11-26,Standard Class,CUST-154,Farhan King,Consumer,United States,Baltimore,Maryland,East,FUR-08,Furniture,Tables,Bevis Conference Table,990.59,2,0.29,-208.41
+ORD-2025-0332,2025-11-25,2025-11-30,Standard Class,CUST-106,Olivia Bennett,Corporate,United States,San Diego,California,West,FUR-06,Furniture,Furnishings,Bevis 24-inch Wall Shelf,79.07,1,0.07,22.39
+ORD-2025-0333,2025-11-26,2025-12-02,Standard Class,CUST-107,Farhan Watson,Corporate,United States,Raleigh,North Carolina,South,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,123.61,7,0.1,39.68
+ORD-2025-0334,2025-11-29,2025-12-02,Second Class,CUST-049,Carla Foster,Corporate,United States,Tampa,Florida,South,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),145.68,11,0.19,31.77
+ORD-2025-0335,2025-11-29,2025-11-29,Same Day,CUST-070,Isabel Ibrahim,Consumer,United States,Memphis,Tennessee,South,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,821.1,3,0.19,85.35
+ORD-2025-0336,2025-11-30,2025-12-02,Second Class,CUST-080,Henry King,Consumer,United States,San Jose,California,West,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),446.51,11,0.02,122.78
+ORD-2025-0337,2025-11-30,2025-12-06,Standard Class,CUST-142,Carla Bennett,Corporate,United States,Tucson,Arizona,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,301.36,12,0.28,26.68
+ORD-2025-0338,2025-12-01,2025-12-08,Standard Class,CUST-008,Rosa Zimmerman,Consumer,United States,Seattle,Washington,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1338.08,4,0.01,313.48
+ORD-2025-0339,2025-12-01,2025-12-05,Second Class,CUST-047,Daniel Rivera,Consumer,United States,Orlando,Florida,South,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,113.01,4,0.19,21.45
+ORD-2025-0340,2025-12-01,2025-12-07,Standard Class,CUST-049,Carla Foster,Corporate,United States,Tampa,Florida,South,FUR-01,Furniture,Tables,Hon Conference Table,2397.56,3,0.06,402.86
+ORD-2025-0341,2025-12-02,2025-12-05,Second Class,CUST-005,Rosa Harris,Consumer,United States,Cambridge,Massachusetts,East,TEC-01,Technology,Accessories,Logitech MX Wireless Mouse,352.07,5,0.05,123.17
+ORD-2025-0342,2025-12-02,2025-12-03,First Class,CUST-151,Quinn Reed,Corporate,United States,San Diego,California,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,114.58,8,0.27,18.66
+ORD-2025-0343,2025-12-05,2025-12-07,First Class,CUST-003,Brian Baker,Consumer,United States,Los Angeles,California,West,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),85.95,10,0.17,18.37
+ORD-2025-0344,2025-12-05,2025-12-10,Standard Class,CUST-097,Jacob Harris,Corporate,United States,Seattle,Washington,West,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,68.28,4,0.13,20.32
+ORD-2025-0345,2025-12-06,2025-12-10,Standard Class,CUST-003,Brian Baker,Consumer,United States,Los Angeles,California,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1385.39,5,0.18,104.64
+ORD-2025-0346,2025-12-06,2025-12-12,Standard Class,CUST-080,Henry King,Consumer,United States,San Jose,California,West,FUR-01,Furniture,Tables,Hon Conference Table,4208.49,5,0.01,883.99
+ORD-2025-0347,2025-12-06,2025-12-13,Standard Class,CUST-092,Quinn Carter,Corporate,United States,Eugene,Oregon,West,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,337.9,1,0.0,92.65
+ORD-2025-0348,2025-12-07,2025-12-14,Standard Class,CUST-137,Farhan Bennett,Consumer,United States,Buffalo,New York,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),119.29,12,0.24,27.73
+ORD-2025-0349,2025-12-10,2025-12-17,Standard Class,CUST-103,Olivia Morgan,Home Office,United States,Naperville,Illinois,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),95.68,12,0.23,14.58
+ORD-2025-0350,2025-12-10,2025-12-11,First Class,CUST-153,Brian Young,Consumer,United States,Dallas,Texas,Central,FUR-04,Furniture,Chairs,Office Star Faux Leather Chair,1246.96,5,0.12,184.21
+ORD-2025-0351,2025-12-11,2025-12-17,Standard Class,CUST-007,Maya Nelson,Consumer,United States,Springfield,Illinois,Central,TEC-07,Technology,Machines,Samsung 27-inch Monitor,983.29,3,0.03,214.84
+ORD-2025-0352,2025-12-11,2025-12-11,Same Day,CUST-051,William Diaz,Corporate,United States,Tampa,Florida,South,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,307.49,1,0.09,62.24
+ORD-2025-0353,2025-12-11,2025-12-17,Standard Class,CUST-109,Farhan Mitchell,Corporate,United States,Naperville,Illinois,Central,FUR-02,Furniture,Chairs,Herman Miller Aeron Chair,3158.82,3,0.16,575.52
+ORD-2025-0354,2025-12-12,2025-12-18,Standard Class,CUST-117,Liam Sullivan,Consumer,United States,Austin,Texas,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,902.19,3,0.11,166.44
+ORD-2025-0355,2025-12-13,2025-12-17,Standard Class,CUST-004,Jacob Ibrahim,Consumer,United States,Annapolis,Maryland,East,FUR-03,Furniture,Chairs,Novimex Swivel Chair,185.41,1,0.19,21.91
+ORD-2025-0356,2025-12-14,2025-12-19,Standard Class,CUST-065,Isabel Young,Home Office,United States,Chicago,Illinois,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,65.92,4,0.16,17.96
+ORD-2025-0357,2025-12-14,2025-12-19,Standard Class,CUST-099,Samuel Rivera,Home Office,United States,Ann Arbor,Michigan,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),271.72,8,0.18,36.28
+ORD-2025-0358,2025-12-15,2025-12-22,Standard Class,CUST-021,Kavya Evans,Consumer,United States,St. Louis,Missouri,Central,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),290.77,9,0.22,25.9
+ORD-2025-0359,2025-12-15,2025-12-21,Standard Class,CUST-142,Carla Bennett,Corporate,United States,Tucson,Arizona,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1003.56,3,0.01,235.11
+ORD-2025-0360,2025-12-16,2025-12-23,Standard Class,CUST-099,Samuel Rivera,Home Office,United States,Ann Arbor,Michigan,Central,TEC-04,Technology,Phones,Cisco 7941 IP Phone,217.13,1,0.17,34.01
+ORD-2025-0361,2025-12-17,2025-12-21,Standard Class,CUST-028,Noah Evans,Consumer,United States,Naperville,Illinois,Central,FUR-03,Furniture,Chairs,Novimex Swivel Chair,384.55,2,0.16,57.55
+ORD-2025-0362,2025-12-18,2025-12-25,Standard Class,CUST-102,Isabel Diaz,Corporate,United States,Houston,Texas,Central,FUR-05,Furniture,Bookcases,Sauder Camden Bookcase,587.95,2,0.13,97.45
+ORD-2025-0363,2025-12-19,2025-12-23,Second Class,CUST-081,Brian King,Consumer,United States,Grand Rapids,Michigan,Central,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,245.56,8,0.12,62.44
+ORD-2025-0364,2025-12-19,2025-12-25,Standard Class,CUST-144,Liam Harris,Corporate,United States,Boston,Massachusetts,East,OFF-05,Office Supplies,Fasteners,Swingline 747 Stapler,123.74,6,0.14,25.64
+ORD-2025-0365,2025-12-20,2025-12-23,Second Class,CUST-013,Rosa Carter,Corporate,United States,San Jose,California,West,OFF-04,Office Supplies,Storage,Fellowes Bankers Box,341.82,10,0.02,112.92
+ORD-2025-0366,2025-12-21,2025-12-25,Standard Class,CUST-113,Liam Nelson,Consumer,United States,Worcester,Massachusetts,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,69.65,5,0.29,9.7
+ORD-2025-0367,2025-12-21,2025-12-25,Standard Class,CUST-157,Zara Jones,Consumer,United States,Baltimore,Maryland,East,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),19.67,2,0.05,6.15
+ORD-2025-0368,2025-12-22,2025-12-29,Standard Class,CUST-094,Noah Harris,Corporate,United States,New York,New York,East,OFF-09,Office Supplies,Appliances,Hoover Commercial Vacuum,1185.92,4,0.15,-69.76
+ORD-2025-0369,2025-12-23,2025-12-27,Second Class,CUST-050,Victoria Parker,Consumer,United States,Houston,Texas,Central,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,73.77,4,0.06,25.81
+ORD-2025-0370,2025-12-23,2025-12-27,Standard Class,CUST-109,Farhan Mitchell,Corporate,United States,Naperville,Illinois,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,189.99,5,0.17,53.74
+ORD-2025-0371,2025-12-24,2025-12-28,Standard Class,CUST-079,Kavya Sullivan,Consumer,United States,Dallas,Texas,Central,OFF-02,Office Supplies,Paper,Staples Copy Paper (500 Sheets),104.79,11,0.08,30.45
+ORD-2025-0372,2025-12-24,2025-12-29,Standard Class,CUST-087,Noah Bennett,Home Office,United States,San Antonio,Texas,Central,TEC-02,Technology,Accessories,Anker 65W USB-C Charger,141.0,4,0.23,32.0
+ORD-2025-0373,2025-12-24,2025-12-29,Standard Class,CUST-113,Liam Nelson,Consumer,United States,Worcester,Massachusetts,East,OFF-06,Office Supplies,Art,Sharpie Permanent Markers (12-Pack),188.35,12,0.04,64.09
+ORD-2025-0374,2025-12-25,2025-12-31,Standard Class,CUST-002,Samuel Price,Consumer,United States,Buffalo,New York,East,OFF-03,Office Supplies,Supplies,Sanford Uni-Ball Pens (12-Pack),139.69,12,0.11,48.13
+ORD-2025-0375,2025-12-25,2025-12-26,First Class,CUST-058,Alice Morgan,Corporate,United States,Augusta,Georgia,South,FUR-03,Furniture,Chairs,Novimex Swivel Chair,384.55,2,0.16,57.55
+ORD-2025-0376,2025-12-26,2025-12-31,Standard Class,CUST-004,Jacob Ibrahim,Consumer,United States,Annapolis,Maryland,East,OFF-01,Office Supplies,Binders,Avery Heavy-Duty Binder,67.49,4,0.14,19.53
+ORD-2025-0377,2025-12-27,2025-12-31,Standard Class,CUST-084,Umar Morgan,Home Office,United States,Pittsburgh,Pennsylvania,East,TEC-03,Technology,Accessories,Jabra Evolve 65 Headset,453.22,3,0.16,67.36
+ORD-2025-0378,2025-12-27,2025-12-28,First Class,CUST-125,Tanya Foster,Corporate,United States,Savannah,Georgia,South,OFF-07,Office Supplies,Labels,Avery Laser Labels (1000-Pack),442.37,12,0.11,89.21
+ORD-2025-0379,2025-12-30,2025-12-31,Standard Class,CUST-021,Kavya Evans,Consumer,United States,St. Louis,Missouri,Central,FUR-03,Furniture,Chairs,Novimex Swivel Chair,597.43,3,0.13,106.93
+ORD-2025-0380,2025-12-31,2025-12-31,Standard Class,CUST-155,Umar Reed,Home Office,United States,Las Vegas,Nevada,West,TEC-07,Technology,Machines,Samsung 27-inch Monitor,1351.6,4,0.0,327.0
